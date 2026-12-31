@@ -1,0 +1,769 @@
+{
+ "date": "2026-12-31",
+ "papers": [
+  {
+   "id": "2612.47212",
+   "title": "Self-Supervised Contrastive Learning of DESI Quasar Spectra",
+   "link": "https://arxiv.org/abs/2612.47212",
+   "authors": "Anning Gao, Zechang Sun, Yuan-Sen Ting",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "type": "new",
+   "abstract": "Surveys now produce millions of quasar spectra, but most machine-learning tools for them are trained for one task on many labels. We present the REstframe SPECtral Transformer (RESPECT), an encoder trained with a contrastive objective on 1,443,974 quasar spectra from Data Release 1 of the Dark Energy Spectroscopic Instrument (DESI). We apply it to tasks with different label requirements, such as searches for rare objects and catalog contaminants, the classification of broad absorption line (BAL) quasars, and the detection of redshift errors. Without labels, its embedding retrieves similar spectra, and outliers at fixed redshift reveal rare quasars and catalog contaminants. For BAL quasars, pretraining reduces the labels needed for an area under the receiver operating characteristic curve of 0.90 by factors of 6.4 with fine-tuning and 3.3 with the frozen embedding. A classifier fine-tuned on 1,450 visually inspected spectra assigns 18.4% of the quasars to the BAL class, between the 7.0% and 28.1% from the balnicity and absorption indices of DESI, respectively. Without labeled redshift errors, an estimator on the embedding predicts redshift offsets for 581,890 spectra with a scatter of 173 km s$^{-1}$ on trusted redshifts. Blind inspection confirms 71% of its large-redshift-offset flags at $z\\geq1.5$, where an estimated 4% of the catalog redshifts are wrong by more than 1,000 km s$^{-1}$, compared with 4.5%-12.2% in DESI survey validation. The encoder attends to broad spectral features and neglects narrow ones. We release the BAL class probabilities and the redshift offsets, and discuss the limitations of current astronomical foundation models.",
+   "ai": {
+    "summary": "Large spectroscopic cosmological surveys such as DESI observe millions of quasar spectra, which are key tracers of cosmic expansion and the Lyman-$\\alpha$ forest, but standard machine learning tools applied to them are typically supervised and locked into specific tasks requiring extensive hand-labeled datasets. To overcome this limitation, the authors introduce RESPECT (REstframe SPECtral Transformer), an astronomical encoder pretrained on 1.44 million DESI Data Release 1 quasar spectra using self-supervised contrastive learning, compressing each spectrum into a 128-dimensional embedding without task labels. The authors demonstrate that this single pretrained representation can perform diverse downstream tasks, including unsupervised retrieval of rare Type II quasars, outlier and contaminant detection, Broad Absorption Line (BAL) classification, and automated detection of pipeline redshift errors.",
+    "conclusions": [
+     "Pretraining significantly reduces label requirements: reaching a test ROC AUC of 0.90 for BAL classification requires 6.4 times fewer labels with fine-tuning (and 3.3 times fewer with frozen embeddings) compared to training from scratch.",
+     "Unsupervised Mahalanobis distance outlier detection at fixed redshift identifies peculiar spectra with a 74% visual confirmation rate (compared to 6% in controls), flagging rare objects, reddened quasars, and data artifacts.",
+     "Without labeled error training data, an estimator tracking embedding responses to redshift shifts measures catalog redshift offsets with a scatter of 173 km s$^{-1}$ on trusted anchors and confirms large offsets ($>1{,}000$ km s$^{-1}$) in roughly 4% of $z \\ge 1.5$ spectra.",
+     "Attention maps show the encoder focuses predominantly on broad spectral emission and absorption lines while largely ignoring narrow lines and retaining some sensitivity to data signal-to-noise ratio."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "DESI",
+     "quasars",
+     "machine learning",
+     "spectroscopy",
+     "redshift estimation"
+    ],
+    "source": "full text",
+    "model": "gemini-3.7-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.47390",
+   "title": "Particle mixings in Gaussian white noise background",
+   "link": "https://arxiv.org/abs/2612.47390",
+   "authors": "Andrea Addazi, Qingyu Gan",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "type": "new",
+   "abstract": "In this work, we show that for a mixing system in a background field with Gaussian white noise spectrum, the first several perturbation orders of the conversion probability can be resummed to a closed-form expression. We argue that this expression provides a non-perturbative description, valid in both the weak- and strong-coupling regimes. Applying to the ALP-photon mixing in magnetic background, we find that it has the same form as the result obtained from domain-like approach when the oscillation length is larger than the magnetic coherence length. The oversimplified whitenoise approximation neglects the spatial correlations within the magnetic coherence length, and hence fails to capture the suppression induced by rapid particle oscillations when the oscillation length is much shorter than the magnetic coherence length.",
+   "ai": {
+    "summary": "Particle mixing describes how states convert into each other as they propagate through external fields, such as photons oscillating into axion-like particles (ALPs) in stochastic astrophysical magnetic fields. While varying magnetic backgrounds are commonly modeled either via heuristic discrete domains or through perturbative path integrals, analytical solutions valid across both weak and strong mixing regimes remain rare. In this work, the authors model the background field as Gaussian white noise and calculate the Dyson series expansion of the conversion probability up to eighth order. Exploiting the Dirac-delta correlation function to evaluate high-order multi-integrals via Wick's theorem, they successfully resum the perturbation series into an exact, closed-form exponential expression. They find that this expression agrees with domain-based approximations when the oscillation length exceeds the magnetic coherence length ($l_{\\mathrm{osc}} \\gtrsim \\lambda_B$), but overestimates conversion when $l_{\\mathrm{osc}} \\ll \\lambda_B$ because delta-correlated white noise erases sub-coherence-scale spatial phases.",
+    "conclusions": [
+     "The Dyson perturbation series for two-state mixing in a Gaussian white noise background resums into the non-perturbative form $\\langle \\mathcal{P}_{a \\leftrightarrow b} \\rangle = \\frac{1}{2}(1 - e^{-2 B_{\\mathrm{rms}}^2 L z})$, equilibrating to $1/2$ at large distances.",
+     "For ALP-photon mixing, the resummed probability yields $\\langle \\mathcal{P}_{\\gamma \\rightarrow \\mathrm{ALP}} \\rangle = \\frac{1}{3}(1 - e^{-g_{a\\gamma}^2 B_{\\mathrm{rms}}^2 L z})$, matching domain-like models within a prefactor when $l_{\\mathrm{osc}} \\gtrsim \\lambda_B$.",
+     "Because mathematical white noise lacks an internal spatial correlation scale, the conversion probability is independent of particle mass splittings and fails to capture the rapid-oscillation suppression occurring when $l_{\\mathrm{osc}} \\ll \\lambda_B$."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "axion-like particles",
+     "ALP-photon mixing",
+     "magnetic fields",
+     "stochastic processes"
+    ],
+    "source": "full text",
+    "model": "gemini-3.8-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.47635",
+   "title": "Constraints and forecasts on the lifetime and fraction of decaying dark matter from Planck, DESI, Pantheon+ and future redshift-space distortions",
+   "link": "https://arxiv.org/abs/2612.47635",
+   "authors": "Javier Ju\u00e1rez-Jim\u00e9nez, Ana Avilez-L\u00f3pez",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "We present updated cosmological constraints on a decaying cold dark matter (DCDM) model, in which a fraction of the cold dark matter decays into dark radiation, and forecast the sensitivity of future redshift-space distortion (RSD) surveys. We combine cosmic microwave background data from Planck PR3, baryon acoustic oscillations from DESI DR2 and Type Ia supernovae from Pantheon+, leaving the sum of the active neutrino masses as a free parameter. We find that the decay rate $\\Gamma_{\\mathrm{dcdm}}$ and the unstable fraction $f_{\\mathrm{dcdm}}$ are not individually constrained by these data: a large decay rate remains viable when the unstable fraction is small, and what the data bound is their product, the effective decay rate of the total cold dark matter $\\Gamma_{\\mathrm{eff}}\\equiv f_{\\mathrm{dcdm}}\\,\\Gamma_{\\mathrm{dcdm}}$. We obtain $\\Gamma_{\\mathrm{eff}} < 3.05~\\mathrm{km~s^{-1}~Mpc^{-1}}$ (95% C.L.), equivalently $\\tau_{\\mathrm{eff}} > 321$~Gyr, tightening the previous best limit on this combination by 19%. The total initial cold dark matter density is constrained at the sub-percent level, $\\omega_{\\mathrm{cdm}}+\\omega^{\\mathrm{ini}}_{\\mathrm{dcdm}} = 0.1183\\pm0.0007$, and we obtain $\\sum m_\\nu < 0.075$~eV (95% C.L.) within the extended model. We then employ a Fisher-matrix formalism with mock $f\\sigma_8$ measurements from Euclid and BOSS, and find that the forecast uncertainty on $\\Gamma_{\\mathrm{eff}}$ is independent of the unstable fraction, $\\sigma(\\Gamma_{\\mathrm{eff}})=4.24~\\mathrm{km~s^{-1}~Mpc^{-1}}$. This is complementary to existing weak-lensing forecasts, which constrain the unstable fraction rather than the decay rate, and highlights the role of RSD probes in testing dark matter stability.",
+   "ai": {
+    "summary": "Decaying cold dark matter (DCDM) scenarios allow a fraction of dark matter to decay into invisible relativistic 'dark radiation', which alters the expansion history and suppresses the growth of large-scale structure. In this work, the authors test this scenario using CLASS and Cobaya against Planck PR3 CMB, DESI DR2 BAO, and Pantheon+ supernovae, treating the sum of neutrino masses as a free parameter. They confirm that linear data are sensitive only to the effective decay rate $\\Gamma_{\\mathrm{eff}} \\equiv f_{\\mathrm{dcdm}}\\Gamma_{\\mathrm{dcdm}}$ rather than the decay rate and unstable fraction independently. Furthermore, they carry out a Fisher forecast using mock redshift-space distortion ($f\\sigma_8$) measurements from Euclid and BOSS to demonstrate how growth-rate data complement weak-lensing surveys in breaking degeneracies in the dark sector.",
+    "conclusions": [
+     "Combined Planck PR3, DESI DR2, and Pantheon+ data place an upper bound on the effective decay rate of $\\Gamma_{\\mathrm{eff}} < 3.05~\\mathrm{km~s^{-1}~Mpc^{-1}}$ (95% C.L.), translating to an effective dark matter lifetime $\\tau_{\\mathrm{eff}} > 321~\\mathrm{Gyr}$ (a 19% improvement over Planck 2018 + BOSS DR12).",
+     "Active neutrino masses remain tightly constrained at $\\sum m_\\nu < 0.075~\\mathrm{eV}$ (95% C.L.), indicating negligible degeneracy between neutrino mass and late-time dark matter decay.",
+     "Fisher forecasts using mock Euclid and BOSS void-galaxy $f\\sigma_8$ measurements yield an expected uncertainty of $\\sigma(\\Gamma_{\\mathrm{eff}}) = 4.24~\\mathrm{km~s^{-1}~Mpc^{-1}}$, which is completely independent of the assumed unstable fraction $f_{\\mathrm{dcdm}}$.",
+     "Spectroscopic growth measurements constrain the total effective decay rate but leave the unstable fraction unconstrained, showing that combining RSD with weak lensing (which primarily bounds $f_{\\mathrm{dcdm}}$) is essential to fully break dark sector degeneracies."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While it utilizes Euclid RSD forecasts and the Planck + DESI DR2 + Pantheon+ likelihood combination, the core topic is decaying dark matter particle phenomenology rather than modified gravity or relativistic/inhomogeneous simulations.",
+    "tags": [
+     "decaying dark matter",
+     "redshift-space distortions",
+     "Euclid",
+     "DESI",
+     "growth rate"
+    ],
+    "source": "full text",
+    "model": "gemini-3.8-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.47948",
+   "title": "Primordial black holes from the collapse of thin-wall curvature bubbles",
+   "link": "https://arxiv.org/abs/2612.47948",
+   "authors": "Haipeng An, Xuan Zeng",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "type": "new",
+   "abstract": "We investigate the formation of primordial black holes (PBHs) from the collapse of spherical thin-wall curvature bubbles in a radiation-dominated universe using numerical relativity. We consider step and logarithmic curvature profiles and determine the PBH mass as a function of the initial curvature amplitude $\\mu$, from the near-critical regime to the large-amplitude limit, including subsequent radiation accretion. We identify three distinct collapse regimes. Near the collapse threshold, the inward-propagating compression wave focuses at the center, and the asymptotic PBH mass follows the critical scaling $M_{\\rm PBH}/M_{H,b}=K(\\mu-\\mu_*)^\\gamma$, where $M_{H,b}$ is the background horizon mass at Hubble entry of the bubble scale. At a relative smoothing width of $\\sigma/L_b=0.01$, we obtain $(\\mu_*,K,\\gamma)=(0.3821,2.96,0.3536)$ and $(0.4142,2.89,0.3544)$ for the step and logarithmic profiles, respectively. At intermediate amplitudes, the collapsing shell becomes trapped before reaching the center, leading to a rapid increase in the PBH mass and a departure from critical scaling. At larger amplitudes, the apparent horizon first forms at a bifurcation sphere associated with the outer throat, and the PBH mass approaches a plateau nearly independent of the initial amplitude. Extrapolating to vanishing smoothing width, we find distinct collapse thresholds of $\\mu_c\\simeq 0.373$ and $0.407$, respectively, but a common formation mass of approximately $2.8M_{H,b}$. Subsequent accretion nearly doubles the PBH mass, yielding an estimated asymptotic plateau of $5.55M_{H,b}$ for the logarithmic profile. We provide an empirical fitting formula that reproduces the asymptotic PBH mass across all three regimes with sub-percent root-mean-square relative residuals.",
+   "ai": {
+    "summary": "When large primordial curvature perturbations re-enter the Hubble horizon in the early radiation-dominated Universe, they can collapse to form primordial black holes (PBHs). While standard studies consider smooth, centrally peaked profiles, mechanisms like inflationary phase transitions can create localized 'curvature bubbles' where the perturbation is flat inside and drops sharply at the boundary, concentrating the initial overdensity in a thin shell. In this work, the authors use spherically symmetric numerical relativity (specifically the fCCZ4 formulation coupled to high-resolution shock-capturing hydrodynamics) to simulate the collapse of thin-wall bubbles with step and logarithmic curvature profiles. They map out the resulting black hole masses from the near-critical collapse threshold all the way to very large initial amplitudes, identifying how the geometry of the shell and subsequent radiation accretion determine the final PBH mass.",
+    "conclusions": [
+     "Near the collapse threshold, inward-propagating compression waves focus at the center, recovering standard Choptuik-style critical scaling $M_{\\mathrm{PBH}} \\propto (\\mu - \\mu_*)^\\gamma$ with the radiation-fluid exponent $\\gamma \\simeq 0.354$.",
+     "At large initial amplitudes, an apparent horizon forms early at an outer throat bifurcation sphere, causing the PBH formation mass to saturate at a universal plateau of $\\approx 2.8\\,M_{H,b}$ (where $M_{H,b}$ is the horizon mass at bubble horizon entry); subsequent radiation accretion roughly doubles this to $\\approx 5.55\\,M_{H,b}$.",
+     "The presence of an initial throat (type-II profile) does not guarantee black hole formation: radiation pressure can easily disperse thin-wall bubbles below a finite threshold ($\\mu_c \\simeq 0.373$ for step profiles), causing standard compaction-function criteria to fail when extrapolated to thin walls.",
+     "The authors introduce a Weibull\u2013Pad\u00e9 empirical fitting formula that connects the critical regime, intermediate shell-trapping, and the large-amplitude plateau with sub-percent residuals across initial amplitudes."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While the paper employs numerical relativity and spherical collapse simulations, it focuses strictly on early-universe primordial black hole formation in the radiation era, which is peripheral to your focus on large-scale structure, Euclid beyond-$\\Lambda$CDM emulators, and late-time inhomogeneous cosmologies.",
+    "tags": [
+     "primordial black holes",
+     "numerical relativity",
+     "critical collapse",
+     "early universe"
+    ],
+    "source": "full text",
+    "model": "gemini-3.8-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48000",
+   "title": "Can residual extinction explain the SH0ES--Planck discrepancy?",
+   "link": "https://arxiv.org/abs/2612.48000",
+   "authors": "Yuhao Mu, Zhuang Miao, Zhihuan Zhou, Hongchao Zhang",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "We test whether residual extinction can explain the historical discrepancy between the Planck and SH0ES estimates of the Hubble constant $H_0$, 67.4 and 73.0 km s$^{-1}$ Mpc$^{-1}$, respectively. Dust can bias $H_0$ high if calibrating Type Ia supernovae suffer more residual extinction than Hubble-flow supernovae. Using simulations of the Pantheon+ and SH0ES distance ladder, we investigate whether differences in host environment can produce the required bias. Compact clouds of large dust grains can dim individual supernovae with little reddening and no detectable light echo. However, most Hubble-flow supernovae occupy environments similar to those of the calibrators, so their dimming largely cancels the calibration bias. Hubble-flow supernovae in these environments are, on average, only slightly fainter than those elsewhere. With our reference model for ordinary dust, a bias of 0.080 mag remains for clouds to explain. Cloud models that produce this shift overpredict either the brightness contrast or the scatter in standardized calibrator magnitudes. Models satisfying both constraints and the light-echo limits contribute at most 0.015 mag on average. Including ordinary dust gives an equivalent $H_0$ of 70.8 km s$^{-1}$ Mpc$^{-1}$. Approaching the SH0ES value requires a higher extinction-to-reddening ratio for calibrators alone. None of the host properties we examined can account for this difference.",
+   "ai": {
+    "summary": "The ongoing discrepancy between local measurements of the Hubble constant ($H_0 \\approx 73.0\\text{ km s}^{-1}\\text{ Mpc}^{-1}$ from SH0ES) and early-universe inferences ($H_0 \\approx 67.4\\text{ km s}^{-1}\\text{ Mpc}^{-1}$ from Planck) remains a central puzzle in modern cosmology, prompting searches for uncorrected astrophysical systematics. A potential culprit is residual dust extinction: if nearby calibrating Type Ia supernovae (SNe Ia) suffer systematically more dimming than distant Hubble-flow SNe Ia, the local distance ladder will overestimate $H_0$. The authors simulate the Pantheon+ and SH0ES distance ladder to test whether differences in host galaxy environments, ordinary dust laws, or compact clouds of large dust grains (which cause nearly wavelength-independent, 'gray' extinction) can explain the required $0.175\\text{ mag}$ shift. By testing these models against optical/near-infrared colors, standardized calibrator magnitude scatter, and observational limits on supernova light echoes, they find that host-environment dimming largely cancels out between calibrators and Hubble-flow supernovae, leaving dust unable to fully resolve the tension.",
+    "conclusions": [
+     "Reconciling SH0ES and Planck requires a net calibration bias of $0.175\\text{ mag}$, but since roughly 75% of Hubble-flow SNe Ia reside in host environments similar to the calibrators, shared environmental dimming cancels out and contributes only $\\sim 0.007\\text{ mag}$.",
+     "Adopting an ordinary dust mismatch where calibrators have a higher extinction-to-reddening ratio ($R_B$) accounts for at most $0.095\\text{ mag}$, leaving a remaining deficit of $0.080\\pm 0.035\\text{ mag}$ for gray dust clouds to supply.",
+     "Out of 3,672 compact cloud models tested, those that respect both the observed scatter in standardized calibrator magnitudes and the limits from Hubble Space Telescope light-echo non-detections contribute at most $0.015\\text{ mag}$ of dimming.",
+     "Even when combining the most favorable viable ordinary dust mismatch and cloud extinction models, the maximum equivalent $H_0$ reduction reaches $70.8\\text{ km s}^{-1}\\text{ Mpc}^{-1}$, demonstrating that residual dust cannot explain the full discrepancy."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While directly relevant as background on the observational validity of the local Hubble tension, the paper focuses strictly on supernova host dust extinction and light-echo modeling rather than beyond-$\\Lambda$CDM theory, simulations, or large-scale structure.",
+    "tags": [
+     "Hubble tension",
+     "Type Ia supernovae",
+     "dust extinction",
+     "SH0ES",
+     "Pantheon+"
+    ],
+    "source": "full text",
+    "model": "gemini-3.8-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48373",
+   "title": "Moments of the Compton Kernel Using the Boost Operator Approach",
+   "link": "https://arxiv.org/abs/2612.48373",
+   "authors": "Jens Chluba",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph",
+    "hep-th"
+   ],
+   "type": "new",
+   "abstract": "The moments of the Compton scattering kernel determine the exchange of energy between photons and electrons in isotropic media. Using the boost operator formalism, we derive a set of operators that generate all moments of the fractional photon energy shift from the total scattering cross section, retaining all orders in photon energy and electron momentum. In bra--ket notation, each moment can be expressed as a matrix element between angular monopoles. By transforming the energy weight of the moment to the electron rest frame, we show that the boost into this frame acts on an invariant monopole, leaving only a single return boost to be evaluated. We also derive an operator representation of the thermal average of the moments at fixed electron momentum. For Maxwell--J\u00fcttner electron distributions, the momentum integration operator entering the recurrence simply introduces the dimensionless electron temperature, such that all higher moments can again be generated directly from the thermally averaged cross section. We then consider the effect of stimulated scattering due to the occupation of final photon states in a blackbody radiation field. Using detailed balance, we establish relations between successive odd and even moments that reveal how stimulation affects the moment hierarchy. As an application, we show how relativistic temperature corrections to the Compton equilibrium temperature for small spectral distortions of arbitrary shape can be generated from the first stimulated moment. The separation of boosts from rest-frame scattering makes the angular couplings explicit and may simplify radiative transfer calculations for anisotropic and polarised radiation.",
+   "ai": {
+    "summary": "In cosmology and astrophysics, Compton scattering between photons and electrons drives energy exchange and spectral broadening in environments like the primordial plasma (creating CMB $\\mu$- and $y$-type spectral distortions) and galaxy clusters (the Sunyaev--Zeldovich effect). These processes are governed by the moments $\\Sigma_m$ of the Compton redistribution kernel, which measure the mean powers of the fractional photon energy shift, but computing them at arbitrary photon energy (recoil) and relativistic electron momentum is algebraically complex. Using a boost operator formalism and bra--ket notation in angular space, Chluba shows that every higher-order vacuum moment can be generated directly by applying differential operators to the zeroth moment (the total Klein--Nishina cross section), because transforming the energy weight to the electron rest frame leaves the incoming boost acting trivially on an invariant monopole. The author extends this framework to thermal Maxwell--J\u00fcttner electron distributions and to stimulated scattering (Bose enhancement) in a blackbody radiation field, using detailed balance to link odd and even moments. This provides an exact, analytically tractable way to include relativistic and recoil corrections in radiative transfer and CMB thermalization codes without computing the full scattering kernel.",
+    "conclusions": [
+     "In the electron rest frame, all unstimulated moments $S_m(\\omega)$ are derived in closed form for arbitrary recoil and generated from the total Klein--Nishina cross section $S_0(\\omega)$ via frequency-shift operators.",
+     "At fixed electron momentum $p$, only return angular multipoles $\\ell \\leq m$ contribute to the $m$-th isotropic moment $\\Sigma_m(\\omega_0, p)$, allowing all higher moments to be generated directly from the lab-frame total cross section $\\Sigma_0(\\omega_0, p)$.",
+     "When averaging over a thermal Maxwell--J\u00fcttner electron distribution, the momentum integration operator simply introduces factors of the dimensionless electron temperature $\\theta_{\\rm e}$, meaning all higher thermal moments follow directly from the thermally averaged cross section $\\langle\\Sigma_0\\rangle_{\\rm e}$ without further temperature expansions.",
+     "Including stimulated scattering in a blackbody field couples each moment to higher vacuum moments\u2014for instance, halving the leading Rayleigh--Jeans drift from $4\\theta_{\\rm e}$ to $2\\theta_{\\rm e}$ while leaving the second moment unchanged at leading order\u2014and detailed balance relates weighted integrals of each odd stimulated moment to the next even one.",
+     "For small spectral distortions of arbitrary shape, the first stimulated moment $\\Sigma_1^\\ast$ alone determines the Compton equilibrium temperature, with its first relativistic correction requiring vacuum moments up to $\\Sigma_4$."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "Compton scattering",
+     "CMB spectral distortions",
+     "Sunyaev-Zeldovich effect",
+     "radiative transfer"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48482",
+   "title": "The halo streaming model in $f(R)$ gravity -- I. Matter, halo and galaxy clustering",
+   "link": "https://arxiv.org/abs/2612.48482",
+   "authors": "Cheng-Zong Ruan, Baojiu Li",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "This is the first of two papers that build a complete halo streaming model of galaxy clustering in Hu--Sawicki $f(R)$ gravity using ingredients emulated from $N$-body simulations. We present \\textsc{haloemu}, Gaussian-process emulators of the matter power spectrum, halo mass function and halo correlation functions as functions of $(\\Omega_{\\rm m0}, h, n_{\\rm s}, S_8, \\log|f_{R0}|)$; a companion paper will present the emulators of pairwise velocities. The emulators are trained on the 64 \\textsc{DEGRACE}-pilot cosmologies, each run as five $f(R)$ and $\\Lambda$CDM pairs with matched initial conditions in a $1024\\mathrm{Mpc}/h$ box. By emulating the ratios of statistics to the $\\Lambda$CDM counterpart, in which sample variance largely cancels, and then multiplying by a $\\Lambda$CDM emulator, we achieve $0.5\\%$--$0.6\\%$ accuracies for the matter power spectrum and halo mass function. For halo correlation functions, we use one-loop Lagrangian perturbation theory with one emulated linear bias per halo sample for scales above $50\\mathrm{Mpc}/h$, and an emulated smooth correction to extend that down to $0.5\\mathrm{Mpc}/h$. The emulator prediction has a median accuracy of $0.3\\%$ in $\\Lambda$CDM and $0.8\\%$--$1.0\\%$ in $f(R)$ gravity, for pairs of halo samples in the separate range $0.5$--$120\\mathrm{Mpc}/h$. Combining these with the velocity emulators from Paper~II, the halo streaming model is found to faithfully recover the truth parameter values of $f(R)$ gravity using galaxy clustering data, when applied to Stage-IV-like mock galaxy catalogues. \\textsc{haloemu} is available on \\href{ this https URL }{GitHub}.",
+   "ai": {
+    "summary": "To constrain Hu-Sawicki $f(R)$ modified gravity with Stage-IV galaxy surveys like Euclid and DESI, theoretical models must accurately capture redshift-space galaxy clustering down to nonlinear scales where chameleon screening suppresses the scalar fifth force. In this first of two papers, the authors introduce haloemu, a suite of principal-component and Gaussian-process emulators for the matter power spectrum, cumulative halo mass function, and real-space halo correlation functions at $z=0.25$ across $(\\Omega_{\\rm m0}, h, n_{\\rm s}, S_8, \\log_{10}|f_{R0}|)$. The emulators are trained on the 64 DEGRACE-pilot cosmologies simulated with GLAM and MG-GLAM, where every $f(R)$ run shares its initial conditions with a $\\Lambda$CDM counterpart; emulating this seed-paired boost rather than the raw statistic cancels sample variance and background cosmology dependence, dramatically improving accuracy. For halo clustering, they select fixed-number-density samples and combine one-loop Lagrangian perturbation theory (with scale-dependent $f(R)$ growth) above $50\\,h^{-1}\\mathrm{Mpc}$ with an emulated smooth correction down to $0.5\\,h^{-1}\\mathrm{Mpc}$. Paired with the pairwise velocity emulators from Paper II inside the halo streaming model, the pipeline faithfully recovers $\\log_{10}|f_{R0}|$ from Stage-IV-like mock galaxy catalogues.",
+    "conclusions": [
+     "Emulating seed-paired boosts relative to $\\Lambda$CDM rather than raw $f(R)$ statistics reduces leave-one-out errors from $>2\\%$ down to $0.35\\%$ for the matter power spectrum ($k = 0.1$--$6\\,h\\,{\\rm Mpc}^{-1}$) and $0.4\\%$--$0.6\\%$ for the halo mass function ($10^{12.5}$--$10^{14.7}\\,h^{-1}\\mathrm{M}_\\odot$), matching the fiducial matter power spectrum response to better than $0.1\\%$.",
+     "For fixed-number-density halo correlation functions over $0.5$--$120\\,h^{-1}\\mathrm{Mpc}$, combining one-loop Lagrangian perturbation theory with an emulated linear bias and small-scale ratio achieves a median accuracy of $0.3\\%$ in $\\Lambda$CDM and $0.8\\%$--$1.0\\%$ in $f(R)$ gravity at $2$--$10\\,h^{-1}\\mathrm{Mpc}$.",
+     "Reusing the same five initial-condition seeds across all 64 training cosmologies imprints a systematic large-scale offset that leave-one-out tests miss; comparing against 100-realisation fiducial suites exposes this bias, which is largely removed via a Zel'dovich plus ratio correction.",
+     "Combined with Paper II's velocity emulators in the halo streaming model on $8\\,h^{-3}{\\rm Gpc}^3$ mock galaxy catalogues ($1$--$100\\,h^{-1}\\mathrm{Mpc}$), the pipeline recovers $\\log_{10}|f_{R0}| = -5.06 \\pm 0.27$ for F5 and $-5.93 \\pm 0.56$ for F6, though pushing below $2\\,h^{-1}\\mathrm{Mpc}$ introduces a slight bias due to $0.5\\%$--$1\\%$ theory inaccuracies."
+    ],
+    "relevance": 3,
+    "relevance_reason": "This paper directly develops Hu-Sawicki $f(R)$ emulators (by a co-author of the Sesame emulator) for matter, halo, and galaxy clustering tailored to Stage-IV surveys like Euclid, using seed-paired boosts and LPT that sit squarely at the core of the student's beyond-$\\Lambda$CDM simulation and emulator research.",
+    "tags": [
+     "f(R)",
+     "emulator",
+     "halo streaming model",
+     "galaxy clustering",
+     "modified gravity"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49017",
+   "title": "Cosmological large-scale structure: field-level forward model",
+   "link": "https://arxiv.org/abs/2612.49017",
+   "authors": "Francisco-Shu Kitaura, Natalia V. N. Rodrigues, Daniel Forero-S\u00e1nchez, Yunyi Tang, Francesco Sinigaglia, Jose Mar\u00eda Coloma-Nadal, Jorge E. Garc\u00eda-Farieta, Kilian Peraza Vera, Cheng Zhao, Kentaro Nagamine",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "Mock catalogues and field-level inference both require a model of the tracer field given the initial conditions. We present a forward model of gravity, deterministic bias and stochastic bias for halo counts on a mesh, learned from $N$-body simulations at their own initial conditions by maximising the field-level likelihood, and validated with statistics that do not enter the likelihood. The matter field is computed with Lagrangian perturbation theory and the MASS assignment scheme. The tracers follow a fuzzy, hierarchical cosmic-web bias with the HICOBIAN relation, regularised tidal, $\\Gamma_3$, higher-derivative and environmental terms, with the mean density of every region fixed by a joint normalisation. The stochastic bias is a per-cell likelihood, a tilted Negative Binomial or a Conway--Maxwell--Poisson distribution, and the noise correlation enters the mocks through a Gaussian copula. For AbacusSummit halos at $z=1.1$, on meshes of 15.6 and 3.9 $h^{-1}\\,\\mathrm{Mpc}$, the mocks reproduce the power spectrum, the bispectrum and the noise spectrum within the cosmic variance, and the counts-in-cells cumulants within about $2\\sigma$. With the $N$-body matter field the likelihood improves by $10^5$--$10^6$, while the summary statistics are unchanged and only the noise becomes white. Learned from a single reference simulation, mocks from the initial conditions of 25 and 189 simulations, the reference included, reproduce the scatter of single boxes and the covariance of the tested statistics, with mean statistics within a few per cent. The model serves mock production within the HOLI pipeline and provides the forward model for field-level inference.",
+   "ai": {
+    "summary": "Creating accurate mock galaxy catalogues and performing field-level Bayesian inference both rely on fast forward models that map primordial initial conditions to non-linear tracer distributions. The authors present a differentiable forward model combining Lagrangian Perturbation Theory (3LPT with spherical collapse and ridging), the MASS mass-assignment scheme, and a fuzzy hierarchical cosmic-web bias expansion (HICOBIAN) supplemented by non-local environmental and higher-derivative terms. Instead of fitting summary statistics, the bias and stochastic parameters are learned by maximizing the cell-by-cell field-level composite likelihood on a single reference AbacusSummit N-body simulation at its known initial conditions. The resulting generative model uses a cell-level likelihood distribution (tilted Negative Binomial for overdispersed coarse grids or Conway--Maxwell--Poisson for underdispersed fine grids) and a Gaussian copula to capture spatial noise correlations, accurately reproducing key summary statistics across large simulation ensembles.",
+    "conclusions": [
+     "Field-level likelihood optimization on a single reference simulation yields deterministic and stochastic bias parameters that generalize to predict ensemble mean power spectra, reduced bispectra, and counts-in-cells cumulants within $2\\sigma$ of cosmic variance across up to 189 simulation boxes.",
+     "Non-local environmental bias operators (smoothed tidal and curvature fields alongside a density-environment coupling term) are required to resolve a 6-11% small-scale deficit in the reduced bispectrum inside filaments and knots.",
+     "Substituting the approximate LPT matter field with the true $N$-body matter field increases the field-level log-likelihood by $10^5$--$10^6$ and turns the halo residual noise white, though summary statistics remain largely unaffected.",
+     "Halo count stochasticity shifts from overdispersed on $15.6\\,h^{-1}\\mathrm{Mpc}$ meshes (described by a tilted Negative Binomial) to underdispersed on $3.9\\,h^{-1}\\mathrm{Mpc}$ meshes (described by a Conway--Maxwell--Poisson distribution)."
+    ],
+    "relevance": 2,
+    "relevance_reason": "Relevant to Jonas's work on LPT-based fast approximate forward modeling, halo/galaxy bias expansions, and field-level statistical frameworks for large-scale structure surveys like Euclid.",
+    "tags": [
+     "LPT",
+     "galaxy bias",
+     "field-level inference",
+     "mock catalogues",
+     "cosmological simulations"
+    ],
+    "source": "full text",
+    "model": "gemini-3.5-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49082",
+   "title": "Improving neutrino mass constraints with a compressed marked bispectrum",
+   "link": "https://arxiv.org/abs/2612.49082",
+   "authors": "Jian Qin, Sheng Zheng, Hao-Ran Yu, Yangyang Li",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "Massive neutrinos affect how small-scale clustering varies between overdense and underdense regions. The bispectrum of a marked matter field probes this dependence through the correlation between long-wavelength fluctuations and local small-scale power. Using the Quijote simulations at $z=0$, we show that adding the marked bispectrum to the power spectrum of the same field substantially tightens constraints on the sum of the neutrino masses $M_\\nu$. We compress the bispectrum into a weighted sum of ten cubic moments of three filtered maps. For our reference mark at $k_{\\max}=0.80\\,h\\,\\mathrm{Mpc}^{-1}$, adding this statistic to the marked power spectrum reduces the marginalized error on $M_\\nu$ by a factor of $2.71$, from $15.05$ to $5.56\\,\\mathrm{meV}$ per $(1\\,h^{-1}\\,\\mathrm{Gpc})^3$ box in a six-parameter Fisher forecast. The correlation with the fluctuation amplitude $\\sigma_8$ falls from $0.500$ to $0.026$. To understand the origin of this gain, we compare different matter fields in the same simulation snapshots. For our reference mark, the gain nearly vanishes when we use only cold dark matter and baryons, but is restored when we include neutrinos as a uniform background. These results suggest that the gain arises primarily from the dilution of the cold matter density contrast by weakly clustering neutrinos. We recover nearly the same gain when we calibrate the bispectrum compression weights using the response to dilution in simulations with massless neutrinos.",
+   "ai": {
+    "summary": "Constraining the sum of neutrino masses ($M_\\nu$) using large-scale structure is notoriously difficult because massive neutrinos free-stream out of overdensities, suppressing small-scale growth in a manner that strongly degenerates with the overall clustering amplitude $\\sigma_8$. 'Marked' fields weight local densities differently (for instance up-weighting underdense regions where weakly-clustering neutrinos constitute a larger mass fraction) to help break parameter degeneracies. In this work, the authors introduce a highly compressed marked bispectrum statistic $Q$\u2014constructed as an optimal linear combination of just ten cubic moments from three Fourier-bandpass-filtered density maps\u2014and apply it alongside the marked power spectrum to $z=0$ matter fields from the Quijote N-body simulations. They demonstrate that adding this compressed bispectrum dramatically breaks the $M_\\nu$\u2013$\\sigma_8$ degeneracy, pinpointing the physical mechanism to the dilution effect of smooth neutrinos on the total matter density contrast.",
+    "conclusions": [
+     "At a scale cutoff of $k_{\\max}=0.80\\,h\\,\\mathrm{Mpc}^{-1}$, combining the marked power spectrum with the single compressed bispectrum scalar $Q$ reduces the marginalized $1\\sigma$ error on $M_\\nu$ by a factor of 2.71 (from $15.05$ to $5.56\\,\\mathrm{meV}$ for a $(1\\,h^{-1}\\,\\mathrm{Gpc})^3$ volume).",
+     "The statistical correlation between $M_\\nu$ and $\\sigma_8$ drops precipitously from $0.500$ down to $0.026$, effectively breaking the parameter degeneracy.",
+     "Numerical tests isolating the dark matter and neutrino components reveal that this constraining power originates almost entirely from the background dilution of the cold matter density contrast by unclustered neutrinos, rather than non-linear neutrino clustering itself.",
+     "Optimal compression weights calibrated purely using the dilution response in massless neutrino simulations perform essentially identically to weights trained on full massive neutrino simulations."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While higher-order clustering and neutrino mass constraints are relevant to general large-scale structure, the paper focuses on real-space dark matter field statistics rather than your core research in hybrid bias EFT, modified gravity emulators, or inhomogeneous cosmology.",
+    "tags": [
+     "massive neutrinos",
+     "bispectrum",
+     "marked statistics",
+     "Quijote simulations",
+     "Fisher forecast"
+    ],
+    "source": "full text",
+    "model": "gemini-3.8-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49115",
+   "title": "Precision cosmological inference with the one-loop galaxy bispectrum in redshift space",
+   "link": "https://arxiv.org/abs/2612.49115",
+   "authors": "Guido D'Amico, Matthew Lewandowski, Zhiyu Lu, Pierre Zhang",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "type": "new",
+   "abstract": "We present the implementation and validation of the one-loop redshift-space galaxy bispectrum in PyBird. The model includes nonlinear galaxy bias, counterterms, stochastic contributions, and IR resummation, together with observational effects such as Alcock-Paczynski distortions, survey window convolution, and triangle binning. Output bispectra are available in several angular bases, including Legendre multipoles, spherical harmonics and tripolar spherical harmonics. Dedicated algorithms tailored to Stage-IV accuracy are developed to ensure computational efficiency throughout the pipeline. On 805 triangles and four Legendre multipoles (the monopole and three quadrupoles), one evaluation takes $\\sim 0.05\\,(0.03)$ seconds on one CPU (GPU), accelerated via JAX. With fast built-in surrogates, analytic marginalisation over linear parameters, and vectorised gradient-based sampling, a typical Stage-IV cosmological inference with hundreds of nuisance parameters across multiple redshift bins completes end-to-end in about 1.5 hours on a modern laptop. The pipeline is validated on the PT challenge simulations of volume $V=566\\, h^{-3}\\,{\\rm Gpc}^3$ at redshift $z=0.61$, on which $\\Omega_m$, $h$, and $\\sigma_8$ are recovered within $\\lesssim 1.5\\sigma$ up to $k_{\\rm max}=0.20\\, h\\,{\\rm Mpc}^{-1}$. On Stage-IV mocks, including the bispectrum improves the determination of these $\\Lambda$CDM parameters by respectively $\\sim 1.7, 1.1$, and $1.5$ over the power spectrum alone. When combined with cosmic microwave background data from Planck and forthcoming Simons Observatory, the addition of the bispectrum is forecast to improve the sensitivity to the neutrino mass and the dark-energy equation-of-state parameters $(w_0, w_a)$ by $\\sim 1.3$ and $2.2$, respectively. Now publicly available and interfaced with modern inference frameworks, the bispectrum in PyBird is ready-to-fly with Stage-IV galaxy surveys.",
+   "ai": {
+    "summary": "As gravity pulls matter together over cosmic time, it generates non-Gaussian correlations that leak cosmological information out of the two-point power spectrum and into the three-point bispectrum. While extending theoretical models of the redshift-space galaxy bispectrum to one-loop order in the Effective Field Theory of Large-Scale Structure (EFTofLSS) unlocks much smaller scales ($k_{\\rm max} \\simeq 0.20\\,h\\,{\\rm Mpc}^{-1}$), doing so for Stage-IV surveys like Euclid and DESI has been bottlenecked by computational cost and observational systematics. The authors resolve this by implementing and publicly releasing the full one-loop redshift-space galaxy bispectrum (monopole and three quadrupoles) in the Python code PyBird, including nonlinear galaxy bias, counterterms, infrared resummation around the BAO scale, Alcock-Paczy\u0144ski distortions, survey window convolution, and conversions between Legendre, spherical harmonic, and tripolar spherical harmonic bases. By accelerating the pipeline with JAX, built-in cosmological surrogates, analytic marginalisation over linear nuisance parameters, and gradient-based sampling (NUTS), they reduce a full Stage-IV multi-bin inference to about 1.5 hours on a modern laptop and validate it against large-volume simulations and Stage-IV forecasts.",
+    "conclusions": [
+     "Performance: Evaluating 805 triangles across the monopole and three quadrupoles takes $\\sim 0.05\\,{\\rm s}$ on a CPU ($0.03\\,{\\rm s}$ on a GPU) with JAX; combined with built-in surrogates and gradient-based NUTS sampling, an end-to-end Stage-IV fit with $5$ cosmological and $21$ nuisance parameters finishes in $\\sim 1.5$ hours on a laptop.",
+     "Validation and covariance: Tested on the $V=566\\,h^{-3}\\,{\\rm Gpc}^3$ PT challenge simulations at $z=0.61$, the joint power spectrum and bispectrum fit recovers $\\Omega_m$, $h$, and $\\sigma_8$ within $\\lesssim 1.5\\sigma$ up to $k_{\\rm max}=0.20\\,h\\,{\\rm Mpc}^{-1}$, whereas using a Gaussian covariance instead of a non-Gaussian analytical covariance introduces a $>5\\sigma$ parameter bias.",
+     "Angular truncation: Retaining the full line-of-sight angular dependence at tree level while truncating the loop corrections at $\\ell \\leq 2$ (monopole plus quadrupoles) meets Stage-IV accuracy requirements, though the quadrupoles must still be computed internally even for monopole-only analyses to handle window convolution and Alcock-Paczy\u0144ski mixing accurately.",
+     "Stage-IV forecasting gains: Adding the bispectrum to the power spectrum improves constraints on $\\Omega_m$, $h$, and $\\sigma_8$ by factors of $\\sim 1.7$, $1.1$, and $1.5$, respectively; when combined with Planck and Simons Observatory CMB data, it improves sensitivity to $\\sum m_\\nu$ by $\\sim 1.3$ ($\\sigma(\\sum m_\\nu)=0.026\\,{\\rm eV}$) and the $(w_0, w_a)$ dark-energy Figure of Merit by $\\sim 2.2$ ($\\sigma(w_0)=0.08$, $\\sigma(w_a)=0.21$)."
+    ],
+    "relevance": 2,
+    "relevance_reason": "This paper is directly relevant to your Euclid non-linear galaxy clustering work, providing an EFTofLSS one-loop bispectrum pipeline with built-in cosmological surrogates and forecasts for dynamical dark energy $(w_0, w_a)$ and beyond-$\\Lambda$CDM extensions.",
+    "tags": [
+     "bispectrum",
+     "EFTofLSS",
+     "Euclid",
+     "surrogate",
+     "w0wa"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.47209",
+   "title": "First-Order Phase Transitions in Large-$N_{c}$ Yang-Mills from Holography",
+   "link": "https://arxiv.org/abs/2612.47209",
+   "authors": "Enrico Morgante, Nicklas Ramberg, Pedro Schwaller",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "type": "cross",
+   "abstract": "We discuss the first-order confinement phase transition in the early universe in a dark $\\mathrm{SU(N_c)}$ theory, where calculating the critical bubbles demands non-perturbative methods. Employing improved holographic QCD, with its free parameters calibrated against up-to-date lattice data, we derive an effective action and propose a new ansatz for the full kinetic term. We compute the nucleation of critical bubbles and phase-transition parameters, which are subsequently used to predict the associated gravitational-wave spectrum. We discuss the role of the minimal temperature and the small amount of supercooling of the theory. As an independent consistency check, we compute the surface tension and find good agreement with lattice results when the full kinetic term is retained. Finally, we discuss the failure of the thin-wall approximation for the calculation of the bounce action in the absence of the complete kinetic term.",
+   "ai": {
+    "summary": "In the early universe, a strongly coupled dark sector\u2014such as a pure-glue $\\mathrm{SU}(N_c)$ Yang-Mills theory\u2014can undergo a first-order confinement phase transition as dark gluons bind into dark glueballs, nucleating bubbles that generate gravitational waves. Because strong coupling makes standard perturbative calculations unreliable, the authors study this transition using Improved Holographic QCD (IHQCD), a 5D gravitational dual where the deconfined plasma corresponds to a 5D black hole and the confined phase corresponds to a thermal gas. Calibrating the model's dilaton potential against up-to-date $\\mathrm{SU}(N_c)$ lattice data, they derive an effective action for the order parameter, propose an ansatz for its full kinetic term, and compute bubble nucleation numerically via a shooting algorithm. They validate their effective action against lattice surface-tension measurements and use the resulting phase-transition parameters to predict the stochastic gravitational-wave spectrum.",
+    "conclusions": [
+     "Calibrating IHQCD to $\\mathrm{SU}(N_c)$ lattice data ($N_c=3, 8$) limits supercooling to $(T_c - T_{\\mathrm{min}})/T_c \\lesssim 3\\%$ (and $\\lesssim 60\\%$ for unconstrained parameters), due to a minimal temperature $T_{\\mathrm{min}}$ below which the deconfined black hole solution ceases to exist.",
+     "Retaining the full kinetic term in the effective action reproduces lattice results for the confined-deconfined surface tension to $\\mathcal{O}(1)$ accuracy, whereas the existence of $T_{\\mathrm{min}}$ invalidates the thin-wall approximation across most of the parameter space.",
+     "The confinement phase transition is very rapid, with its inverse duration $\\beta/H$ ranging from $10^5$ to $10^7$ for $N_c$ up to $100$.",
+     "Consequently, the predicted gravitational-wave signal from acoustic oscillations is too weak to be detected in the near future, peaking at $\\Omega_{\\mathrm{GW}}(f_p) \\simeq 10^{-18}$ for realistic bubble wall velocities (and up to $10^{-16}$ for runaway walls with $v_w = 1$)."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "phase transitions",
+     "holography",
+     "dark Yang-Mills",
+     "gravitational waves"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.47221",
+   "title": "Enhancement of Supermassive Black Hole Production from Dissipative Dark Matter",
+   "link": "https://arxiv.org/abs/2612.47221",
+   "authors": "Niayesh Afshordi, David Dunsky, Akshay Ghalsasi, Lisa Randall",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "astro-ph.HE"
+   ],
+   "type": "cross",
+   "abstract": "Even if most dark matter is cold and collisionless, a subdominant component that can radiate away its energy would cool and collapse much as baryons do. In this work, we show how such a dissipative dark matter (DDM) component can explain the high-redshift supermassive black holes (SMBHs) observed by the James Webb Space Telescope, which are challenging to reconcile with standard astrophysical models. We chronicle the rich astrophysical phenomenology of black hole formation and growth in the presence of DDM. Following a realistic halo growth history, we compute how much DDM cools and settles into the galaxy as a function of redshift. We show how cold DDM in the galaxy can form gravitationally bound clumps that Jeans collapse to source heavy black hole seeds or partially remain as gravitationally unbound diffuse DDM gas that can lose angular momentum via gravitational torques and migrate towards the galactic center to feed a central black hole that was formed from conventional matter or from DDM. We show how the DDM accretion disk surrounding this central black hole can possess a significantly lower opacity than a SM accretion disk, leading to reduced radiation pressure and thus to super-Eddington accretion. We isolate a region of parameter space with \"neutral accretion\" not directly constrained by Eddington accretion and a region of parameter space in which direct collapse black holes form. Altogether we find a large region of DDM parameter space in which some or all of these effects enhance SMBH production to match high-redshift observations.",
+   "ai": {
+    "summary": "Recent observations by JWST and Chandra have revealed supermassive black holes (SMBHs) of $10^6$--$10^8\\,M_\\odot$ at redshifts $z \\sim 8.7$--$10.6$, which are too massive to have grown from standard Population III stellar seeds ($\\sim 10^2\\,M_\\odot$) under Eddington-limited accretion (the maximum rate before outward radiation pressure halts gas infall). To explain these early giants without relying solely on exotic baryonic astrophysics, the authors investigate a subdominant ($5\\%$) dissipative dark matter (DDM) component\u2014specifically atomic dark matter consisting of a dark proton ($m_X$), dark electron ($m_c$), and massless dark photon with coupling $\\alpha_X$\u2014that can radiate energy, cool, and collapse like ordinary baryons. They build a semi-analytical framework that tracks the average growth history of the host halo, computes how much DDM cools via dark bremsstrahlung and atomic transitions into a dark galactic disk, models fragmentation into DDM stars versus angular-momentum-driven infall of diffuse gas, and solves an $\\alpha$-disk accretion model around the central black hole. Across a wide region of $(\\alpha_X, m_c, m_X)$ parameter space, DDM successfully reproduces the observed high-redshift SMBH masses through a combination of extra accretable fuel, reduced radiation pressure, neutral disk accretion, and heavy black hole seed formation.",
+    "conclusions": [
+     "With a $5\\%$ DDM mass fraction (consistent with Bullet Cluster and CMB bounds), a large region of $(\\alpha_X, m_c, m_X)$ parameter space reproduces benchmark high-$z$ SMBH observations (e.g., $M_{\\rm BH} \\sim 10^7\\,M_\\odot$ at $z = 8.7$) even when modeling only average halo assembly histories.",
+     "For $\\alpha_X < \\alpha_{\\rm SM}$ and $m_c > m_e$, $m_X > m_p$, a reduced dark Thomson scattering cross-section lowers radiation pressure in the accretion disk, relaxing the Eddington limit and enabling super-Eddington growth from standard $100\\,M_\\odot$ Pop III seeds.",
+     "When the dark atomic binding energy $B_X = \\frac{1}{2}\\alpha_X^2 m_c$ is sufficiently large, the accretion disk temperature falls below $B_X$ and the DDM becomes neutral, allowing rapid 'neutral accretion' unconstrained by Eddington radiation pressure even in geometrically thin disks.",
+     "In atomically cooled halos where dark molecular cooling is inefficient, collapsing DDM gas clouds can form massive DDM stars that collapse into heavy black hole seeds, bypassing the slow growth bottleneck at $z \\gtrsim 20$."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "dissipative dark matter",
+     "supermassive black holes",
+     "high-redshift",
+     "accretion disks",
+     "JWST"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.47235",
+   "title": "Identifying Pre-BBN Kination with Cosmic-String Gravitational Waves: From LISA to LISA--ET",
+   "link": "https://arxiv.org/abs/2612.47235",
+   "authors": "Marco Chianese, Satyabrata Datta, Gennaro Miele, Rome Samanta, Ninetta Saviano",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "type": "cross",
+   "abstract": "The pre-Big Bang Nucleosynthesis (BBN) expansion history remains only weakly constrained. Using gravitational waves from cosmic strings, we test whether radiation domination holds against an early kination epoch through Bayesian model selection, while marginalizing over instrumental noise and astrophysical foregrounds. We find that the Laser Interferometer Space Antenna (LISA) alone can identify kination only within a limited region of parameter space, most notably when the transition occurs close to BBN. By combining observations from LISA and the Einstein Telescope (ET), we leverage the kination-induced enhancement at higher frequencies, thereby enlarging the identifiable region and improving the reconstruction of both the string tension and the transition temperature compared with either detector acting alone. Overall, our results demonstrate how multiband gravitational-wave spectroscopy provides a powerful probe of nonstandard pre-BBN expansion histories.",
+   "ai": {
+    "summary": "Before Big Bang Nucleosynthesis (BBN, $T \\sim \\text{MeV}$), the expansion history of the Universe is loosely constrained, allowing for non-standard epochs such as a stiff \"kination\" phase ($w=1$) dominated by scalar field kinetic energy. Stochastic gravitational wave (GW) backgrounds produced by scaling networks of Nambu-Goto cosmic strings encode this expansion history, as a kination era enhances the GW spectrum at high frequencies above a break frequency ($f_{\\text{brk}}^{\\text{kin}} \\propto T_{\\text{end}} / \\sqrt{G\\mu}$). In this paper, the authors perform Bayesian model selection and parameter estimation using synthetic data to test whether space-based (LISA) and ground-based (Einstein Telescope, ET) detectors can distinguish a pre-BBN kination epoch from standard radiation domination while marginalizing over instrumental noise and astrophysical foregrounds. They show that while LISA alone has limited power to identify kination (and much of its identifiable region is already excluded by current LVK bounds), combining LISA and ET across multiple frequency bands breaks parameter degeneracies and vastly expands the parameter space where a pre-BBN kination era can be detected and characterized.",
+    "conclusions": [
+     "LISA alone can identify a kination epoch only in a small region of parameter space (low transition temperatures $T_{\\text{end}}$ near BBN and relatively large string tensions $G\\mu$), much of which is already ruled out by current LVK O4a stochastic GW bounds.",
+     "Combining LISA and Einstein Telescope (LISA+ET) observations provides crucial high-frequency coverage that resolves the kination spectral break, drastically increasing the Bayes factor in favor of kination across unconstrained regions of parameter space.",
+     "Multiband observations break the strong degeneracy between string tension $G\\mu$ and transition temperature $T_{\\text{end}}$ (e.g. at benchmark $T_{\\text{end}} = 0.1\\text{ GeV}$, $G\\mu = 10^{-14.32}$), achieving parameter reconstruction precision ($G^{\\text{best}} > 1$) superior to either detector individually.",
+     "The authors highlight the critical conceptual separation between GW signal detection, parameter estimation, and cosmological model identification: detecting a cosmic-string signal does not imply identification of early-universe physics without resolving the high-frequency spectral shape."
+    ],
+    "relevance": 0,
+    "relevance_reason": "This paper investigates pre-BBN early Universe physics (kination) using stochastic gravitational wave backgrounds from cosmic strings for LISA and ET, which falls outside your core focus on beyond-$\\Lambda$CDM non-linear simulations, emulators, and inhomogeneous cosmology for Euclid.",
+    "tags": [
+     "gravitational waves",
+     "cosmic strings",
+     "early universe",
+     "LISA",
+     "Einstein Telescope"
+    ],
+    "source": "full text",
+    "model": "gemini-3.6-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48078",
+   "title": "Galactic microlensing constraints on extended dark objects",
+   "link": "https://arxiv.org/abs/2612.48078",
+   "authors": "Djuna Croon, Digvijay Roy Varier",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "type": "cross",
+   "abstract": "Gravitational microlensing constrains dark matter in the form of extended dark objects (EDOs), with a sensitivity that depends on both their physical size and internal density profile. We develop a general framework for recasting Galactic microlensing constraints on point-like lenses, such as primordial black holes (PBHs), into constraints on EDOs with a range of density profiles. Our approach incorporates the effects of lens structure, Galactic halo models, velocity distributions, observational detection efficiencies, and foreground populations. We validate the framework by reproducing published microlensing constraints and apply it to the OGLE-III+IV survey to derive the most stringent current bounds on EDOs. We find that objects with radii enclosing 90% of their mass of up to 300 $R_\\odot$ can constitute at most approximately 0.6% of dark matter near the peak sensitivity. To facilitate the reinterpretation of existing and future microlensing searches, we release a publicly available, user-friendly software package, EMC$^2$, which accommodates a broad range of lens profiles and user-defined astrophysical assumptions.",
+   "ai": {
+    "summary": "Gravitational microlensing is a key observational technique for probing dark matter comprised of compact objects like primordial black holes, but many dark matter models predict spatially extended objects (EDOs)\u2014such as axion miniclusters, boson stars, or dark subhalos\u2014whose finite spatial size suppresses peak magnification and alters light-curve shapes. The authors introduce EMC2 (EDO Microlensing Constraint Calculator), an open-source framework designed to recast standard point-lens microlensing constraints into bounds on extended dark objects with arbitrary density profiles, halo models, and velocity distributions. Applying this framework to 20 years of OGLE-III and OGLE-IV light curves towards the Large Magellanic Cloud, they update and extend existing EDO limits by over two orders of magnitude in mass. They find that extended objects with radii containing 90% of their mass up to 300 solar radii can constitute at most about 0.6% of the dark matter at peak sensitivity, demonstrating that microlensing remains a powerful constraint on semi-compact dark matter candidates.",
+    "conclusions": [
+     "Developed EMC2, a publicly available Python tool that converts point-lens microlensing exclusion limits into constraints on Extended Dark Objects (EDOs) for arbitrary radial density profiles and halo kinematics.",
+     "Analyzed 20 years of OGLE-III and OGLE-IV LMC data, deriving updated constraints that extend EDO mass coverage by more than two orders of magnitude compared to previous EROS-2 and OGLE-IV bounds.",
+     "Constrained EDOs with 90% mass-enclosing radii $R_{90} \\le 300 R_{\\odot}$ to make up at most $\\sim 0.6\\%$ of dark matter near peak survey sensitivity.",
+     "Demonstrated that while Galactic halo choices (e.g., cored vs. adiabatically contracted NFW profiles) shift overall constraint strength, microlensing remains sensitive to extended objects with radii up to several thousand solar radii."
+    ],
+    "relevance": 0,
+    "relevance_reason": "The paper focuses on Galactic microlensing constraints on dark matter compact/extended objects (PBHs, axion miniclusters), which is unrelated to Jonas's PhD research on Euclid LSS simulations, modified gravity, fast emulators, and inhomogeneous cosmology.",
+    "tags": [
+     "microlensing",
+     "dark matter",
+     "extended dark objects",
+     "OGLE",
+     "primordial black holes"
+    ],
+    "source": "full text",
+    "model": "gemini-3.6-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48375",
+   "title": "Bootstrapping tensor non-Gaussianities from massive spinning fields during inflation",
+   "link": "https://arxiv.org/abs/2612.48375",
+   "authors": "Carlos Duaso-Pueyo, Kaiyuan Fan, Xin-Chen He, Dong-Gang Wang",
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "type": "cross",
+   "abstract": "Cosmological correlators carry informative fingerprints of new physics in the high energy environment of the primordial Universe. In this paper, we present a systematic study of non-Gaussianities with primordial gravitational waves arising from the exchange of massive spinning particles during inflation, namely the scalar-scalar-tensor, scalar-tensor-tensor, and tensor-tensor-tensor bispectra. Using the bootstrap approach, we classify the characteristic cosmological collider signals in these primordial bispectra and derive their full analytic shape functions for any kinematics. Concretely, we consider boost-breaking interactions among the inflaton, graviton and a massive field with arbitrary spin in de Sitter, and allow the three fields to have their own sound speeds. To account for this, we derive a generalized three-point scalar seed function and examine its analytic structure. Then, starting from this scalar seed, we use spin-raising and weight-shifting operators to compute the aforementioned tensor bispectra from spinning exchanges. We find that the scalar-scalar-tensor and scalar-tensor-tensor bispectra can reach potentially observable sizes, with rich structures in the squeezed-limit oscillations and angular dependence that encode the mass and spin of the exchanged particle, whereas the tensor-tensor-tensor bispectrum remains suppressed. Our results provide a classification of tensor non-Gaussianities in cosmological collider physics and identify their detectability in CMB B-mode experiments.",
+   "ai": {
+    "summary": "Cosmological collider physics aims to detect heavy particles present during inflation by searching for characteristic oscillatory signatures in primordial non-Gaussianity (PNG). While most previous theoretical studies focused on scalar curvature perturbations, this paper extends the boostless cosmological bootstrap framework to compute primordial bispectra involving tensor perturbations (gravitons $\\gamma$): $\\langle\\zeta\\zeta\\gamma\\rangle$, $\\langle\\zeta\\gamma\\gamma\\rangle$, and $\\langle\\gamma\\gamma\\gamma\\rangle$. The authors generalize scalar seed functions to accommodate independent propagation speeds for inflatons, gravitons, and massive spinning particles, applying weight-shifting and spin-raising differential operators to obtain full analytic shape functions. They find that mixed scalar-tensor bispectra can achieve amplitudes accessible to upcoming CMB B-mode experiments\u2014particularly when the inflaton sound speed is small\u2014whereas pure tensor bispectra remain strongly suppressed under effective field theory bounds.",
+    "conclusions": [
+     "Derived full analytic shape functions for all single-exchange primordial bispectra with gravitons ($\\langle\\zeta\\zeta\\gamma\\rangle$, $\\langle\\zeta\\gamma\\gamma\\rangle$, $\\langle\\gamma\\gamma\\gamma\\rangle$) mediated by massive spinning fields with arbitrary sound speeds.",
+     "Identified that mixed scalar-tensor non-Gaussianities ($\\langle\\zeta\\zeta\\gamma\\rangle$ and soft-graviton $\\langle\\zeta\\gamma\\gamma\\rangle$) can reach observable levels in future CMB B-mode surveys, particularly in scenarios with reduced inflaton sound speed $c_s$.",
+     "Showed that the pure graviton bispectrum $\\langle\\gamma\\gamma\\gamma\\rangle$ remains theoretically suppressed due to perturbativity and radiative stability bounds on the inflation effective field theory couplings.",
+     "Mapped out distinct squeezed-limit oscillatory frequencies (indexing particle mass) and angular profiles $P_s^2(\\cos\\theta)$ (indexing spin), as well as novel equilateral and low-speed collider shapes."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "primordial non-Gaussianity",
+     "cosmological collider",
+     "gravitational waves",
+     "inflation",
+     "CMB B-modes"
+    ],
+    "source": "full text",
+    "model": "gemini-3.6-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48451",
+   "title": "Open dynamics of inflationary perturbations: A general Gaussian time-local framework",
+   "link": "https://arxiv.org/abs/2612.48451",
+   "authors": "Amaury Micheli, Yuto Oshima, Tomo Takahashi",
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "quant-ph"
+   ],
+   "type": "cross",
+   "abstract": "We analyse the non-unitary dynamics of the quantum state of scalar perturbations during inflation. Restricting to situations where inflation can be modelled as single-field and perturbations are Gaussian, we model their evolution using a Lindblad equation that we show to be the most generic under some assumptions (time-locality, homogeneity, isotropy, quadratic generator). Abstracting from the cosmological situation, we derive the general solution of this equation for arbitrary unitary and non-unitary terms, and obtain a set of conditions under which they correspond to a physically meaningful evolution. We then apply this formalism to the case of inflationary perturbations by taking the unitary evolution to be that of de Sitter, and keeping the non-unitary terms of power law forms. In our study, the quantum state of the perturbations decomposes into states of independent pairs of modes which are fully described by their purity, squeezing parameter and squeezing angle. First, we consider a unitary evolution with only diffusion. The squeezing parameter can never be reduced by more than $75\\%$ compared with its unitary value, whereas the purity is typically exponentially suppressed. This generalises a result we had previously obtained for more restricted dynamics. Second, we show that including friction can qualitatively change the dynamics and drive the quantum state to a stationary state in a friction-dominated regime. In this regime purity need not be small and squeezing need not be large. Finally, we show that both diffusion and friction contribute to erasing the quantum correlations between opposite momenta modes which the unitary dynamics generates.",
+   "ai": {
+    "summary": "In standard cosmological inflation, primordial scalar curvature perturbations evolve unitarily from a quantum vacuum into a highly squeezed quantum state. However, interactions with unobserved environmental degrees of freedom or sub-horizon modes render the perturbations an open quantum system, leading to decoherence (loss of quantum purity) and de-squeezing. The authors formulate the most general time-local, Gaussian master equation of GKSL (Gorini-Kossakowski-Sudarshan-Lindblad) form for scalar perturbations in a quasi-de Sitter background, incorporating position diffusion, momentum diffusion, cross-diffusion, and friction. By obtaining exact analytical solutions, they constrain the parameter space required for physical (completely positive) evolution and analyze how friction and diffusion dictate the late-time quantum state and quantum correlations between opposite-momentum modes.",
+    "conclusions": [
+     "Derived the complete physical consistency conditions (complete-positivity bounds) for time-local, quadratic, Gaussian master equations governing cosmological scalar perturbations.",
+     "Showed that in diffusion-dominated dynamics, state purity is exponentially suppressed over time, but the squeezing parameter $r$ can never be reduced by more than 25% compared to its free unitary value ($r \\ge 0.75 r_{\\text{free}}$).",
+     "Discovered that adding non-unitary friction qualitative alters late-time dynamics by halting squeezing growth and driving modes into a stationary state characterized by bounded purity and small squeezing.",
+     "Demonstrated that both diffusion and friction efficiently destroy quantum correlations between $+\\bm{k}$ and $-\\bm{k}$ modes, often leaving two-point power spectrum observables virtually unchanged."
+    ],
+    "relevance": 0,
+    "relevance_reason": "This paper studies open quantum dynamics and decoherence of primordial scalar perturbations during inflation, which falls outside Jonas's research on non-linear LSS, emulators, modified gravity, and inhomogeneous cosmology.",
+    "tags": [
+     "inflation",
+     "open quantum systems",
+     "Lindblad equation",
+     "decoherence",
+     "primordial perturbations"
+    ],
+    "source": "full text",
+    "model": "gemini-3.6-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48569",
+   "title": "Limits on Detecting Hellings-Downs Correlations with Gamma-Ray Pulsars",
+   "link": "https://arxiv.org/abs/2612.48569",
+   "authors": "Jianli Zhang, Yunlong Zhang, Ran Duan",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO"
+   ],
+   "type": "cross",
+   "abstract": "Can gamma rays reveal Hellings-Downs correlations? Timing 24 pulsars with Fermi for 18.1 yr sets a 95% credible upper limit on strain $A<3.53\\times10^{-15}$ at $1 \\mathrm{yr}^{-1}$ for $h_c\\propto f^{-2/3}$ and $\\log_{10}A$ uniform on $[-20,-10]$. We simulate an isotropic Gaussian gravitational-wave background on the first 12 harmonics at $A=3.1\\times10^{-15}$, the upper end of the NANOGrav 15 yr 90% interval. With known timing, a quadratic test finds the pattern in 19.47% of trials and gives 5% false alarms for independent signals of equal power. At this rate, no phase test exceeds 30.85% power.",
+   "ai": {
+    "summary": "A stochastic gravitational wave background (SGWB) in the nanohertz regime induces quadrupolar spatial correlations in pulsar timing residuals, known as the Hellings-Downs (HD) pattern. While radio pulsar timing arrays (PTAs) have reported evidence for this signal, gamma-ray PTAs using Fermi-LAT data provide an independent check unaffected by interstellar dispersion noise. The authors analyze 18.1 years of Fermi-LAT photon timing for 24 gamma-ray pulsars and derive information-theoretic upper bounds on the detection probability of HD correlations. They demonstrate that even an optimal statistical test under ideal noise conditions has a low chance of detecting the HD pattern with the current LAT pulsar sample, establishing severe limits on photon-only gamma-ray PTA searches.",
+    "conclusions": [
+     "Sets a 95% credible upper limit on the SGWB characteristic strain of $A < 3.53 \\times 10^{-15}$ at $1\\text{ yr}^{-1}$ (assuming $h_c \\propto f^{-2/3}$) using 18.1 years of Fermi-LAT data from 24 pulsars.",
+     "Derives a Fisher-information upper bound showing that at a 5% false-alarm rate, no statistical test on photon phases can exceed a 30.85% detection probability for an injected signal amplitude of $A = 3.1 \\times 10^{-15}$.",
+     "Finds that a standard quadratic cross-correlation statistic achieves 19.47% power under ideal timing conditions, showing that an improved summary statistic can gain at most ~12 percentage points.",
+     "Shows that accounting for pulsar spin uncertainties or absorbing long-wavelength signals into separate radio spin fits further degrades the maximum achievable detection power."
+    ],
+    "relevance": 0,
+    "relevance_reason": "This paper is about detecting nanohertz stochastic gravitational waves with pulsar timing arrays (Fermi-LAT gamma-ray pulsars), which is unrelated to Jonas's profile on non-linear LSS, modified gravity simulations, and inhomogeneous cosmology.",
+    "tags": [
+     "pulsar timing arrays",
+     "gravitational wave background",
+     "Fermi-LAT",
+     "Hellings-Downs correlation"
+    ],
+    "source": "full text",
+    "model": "gemini-3.5-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.48853",
+   "title": "PTA-informed predictions of new physics at higher frequencies",
+   "link": "https://arxiv.org/abs/2612.48853",
+   "authors": "Jeremy M. Wachter, Matthew C. Lombardo",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "type": "cross",
+   "abstract": "We show how using prior distributions informed by pulsar timing array datasets enables more accurate reconstructions of gravitational-wave backgrounds (GWBs) produced by new physics sources at higher frequencies. Informed priors allow us to break degeneracies in the reconstructed parameter-space, so long as the injected parameters are reasonably near to the most-likely region of the prior distributions and the resulting signal is above the instrumental noise floor. We apply this technique to forecasts of GWBs from stable cosmic strings, collapsing domain walls, and first-order phase transitions, using public NANOGrav 15-year datasets, as seen in the LISA band. Domain walls illustrate how informed priors may be effectively used; cosmic strings illustrate a case where informed priors make little impact on reconstructability; and phase transitions are used to test pitfalls in the approach.",
+   "ai": {
+    "summary": "Stochastic gravitational-wave backgrounds (GWBs) from early-universe sources like cosmic strings, domain walls, and first-order phase transitions can span multiple frequency regimes, from nanohertz Pulsar Timing Array (PTA) observations to millihertz space-based interferometers like LISA. The authors demonstrate a framework using posterior parameter distributions from NANOGrav 15-year PTA analyses as data-informed priors for parameter estimation forecasts in the LISA band. Using simulated LISA mock datasets and MCMC sampling with an approximate Whittle likelihood, they evaluate under what conditions PTA priors improve parameter recovery over standard naive uniform priors. They show that PTA-informed priors effectively break high-frequency spectral degeneracies when a signal is above LISA's noise floor and the injected parameters lie near the PTA-preferred region, though care must be taken to avoid false confidence when signals are below instrumental noise.",
+    "conclusions": [
+     "Data-informed priors from PTAs effectively break parameter degeneracies at higher frequencies for models like domain walls, enabling accurate parameter recovery in the LISA band.",
+     "For models lacking high-frequency degeneracies (such as stable cosmic strings with a single tension parameter $G\\mu$), PTA priors provide minimal gain over standard naive priors.",
+     "If a signal lies below the instrumental noise floor (as demonstrated with certain first-order phase transitions), using informed priors can cause MCMC routines to confidently recover the prior distribution rather than the true signal, highlighting the need for noise diagnostics.",
+     "The presented MCMC and KDE pipeline provides a flexible method for forecasting new-physics signal reconstructability across multi-frequency gravitational-wave observatories."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "gravitational waves",
+     "pulsar timing arrays",
+     "LISA",
+     "cosmic strings",
+     "phase transitions"
+    ],
+    "source": "full text",
+    "model": "gemini-3.5-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49034",
+   "title": "A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference",
+   "link": "https://arxiv.org/abs/2612.49034",
+   "authors": "Suchetha Cooray",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO"
+   ],
+   "type": "cross",
+   "abstract": "The dust attenuation curve of a galaxy is determined by the extinction curve, the stellar age distribution, and the star-dust geometry. Here we propose a general formulation that calculates galaxy dust attenuation from these physical ingredients without radiative transfer simulations. Scattering is treated as an effective absorption. Under the formulation, the transmitted fraction of light from stars of each age is the Laplace transform of the distribution of dust optical depths. The Laplace transform has a closed form for foreground screens, mixtures, Poisson clumps, and binned optical depth distributions. We show that for a fixed extinction curve, the star-dust geometry alone produces a diversity of attenuation curves, as seen in radiative transfer simulations. With the dust columns of TNG50 galaxies and no free parameters, the Laplace formulation reproduces the radiative-transfer attenuation curves in tens of milliseconds, with an rms of 0.11 mag from the UV to the near-infrared. In the optical and near-infrared, the rms is 0.09 mag. A single fiducial star-dust geometry model, with a parameterization motivated by simulations and calibrated on observations, reproduces the main observed trends of dust attenuation at both $z\\sim0$ and $z\\sim1$. With precomputed stellar light, the dust attenuation calculation takes about 0.1 ms for 12-band photometry and 2 ms for a spectrum at $R=1000$. This makes galaxy dust attenuation from an extinction curve and star-dust geometry priors computable on the fly with gradients during SED inference.",
+   "ai": {
+    "summary": "This paper introduces a fast, physically motivated method to calculate galaxy dust attenuation by treating the star-dust geometry as a distribution of optical depths. By expressing the transmitted light as the Laplace transform of these optical depth distributions, the authors provide closed-form solutions for various geometries (e.g., screens, clumps, mixtures) that avoid the computational burden of traditional radiative transfer simulations. The model is validated against TNG50-SKIRT simulations and reproduces observed attenuation trends at $z \\sim 0$ and $z \\sim 1$ in milliseconds, enabling its use for on-the-fly calculations during SED inference.",
+    "conclusions": [
+     "The Laplace transform formulation allows for the calculation of galaxy dust attenuation in $\\sim 0.1$ ms for photometry and $\\sim 2$ ms for spectra.",
+     "The method reproduces radiative transfer results with an RMS of 0.11 mag (UV to NIR) and 0.09 mag (optical to NIR) without free parameters.",
+     "The model naturally explains the observed flattening of attenuation curves and the damping of the 2175 \u00c5 bump as a consequence of the star-dust geometry (the spread of dust columns).",
+     "The approach allows for the joint inference of dust grain properties and star-dust geometry parameters, providing a more physical alternative to empirical attenuation laws."
+    ],
+    "relevance": 2,
+    "relevance_reason": "While not directly about modified gravity or inhomogeneous cosmology, the paper provides a highly efficient, gradient-friendly method for SED modeling that is directly applicable to the Euclid survey's needs for fast, accurate non-linear predictions.",
+    "tags": [
+     "SED modeling",
+     "dust attenuation",
+     "radiative transfer",
+     "galaxy evolution",
+     "inference"
+    ],
+    "source": "full text",
+    "model": "gemini-3.1-flash-lite",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49064",
+   "title": "Gravitational waves from phase transitions: what can simulations teach us?",
+   "link": "https://arxiv.org/abs/2612.49064",
+   "authors": "Juan P. Garc\u00e9s, Maya Hager, David J. Weir",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-lat"
+   ],
+   "type": "cross",
+   "abstract": "These lecture notes are based on a four-day lecture series (originally titled \"Primordial sources of gravitational waves: what can simulations teach us?\") given by David J. Weir at the 56th Heidelberg Physics Graduate Days and written by Juan P. Garc\u00e9s and Maya Hager. We first discuss how to determine the dynamics of phase transitions using Monte Carlo simulations, and then how to describe the evolution of bubble walls and the associated gravitational wave production via \"real-time\" simulations. In addition, recent results on the production of gravitational waves sourced by first-order phase transitions are discussed, as well as specifics of the upcoming LISA experiment and the corresponding prospects for gravitational wave detection. Finally, hands-on worksheets are provided in which simulations are carried out for representative toy models.",
+   "ai": {
+    "summary": "First-order phase transitions in the early Universe proceed via the nucleation and expansion of true-vacuum bubbles, generating bulk fluid motion and plasma turbulence that source a stochastic gravitational wave background. These pedagogical lecture notes explain how numerical simulations bridge microscopic particle physics models with macroscopic gravitational wave signatures observable today. The authors outline how 3D lattice Monte Carlo simulations, formulated via high-temperature dimensional reduction, extract equilibrium quantities such as surface tension, latent heat, and bubble nucleation rates. They then describe real-time field-hydrodynamic simulations that capture non-equilibrium bubble wall expansion, wall-plasma friction, and fluid anisotropic stress, concluding with detection prospects for LISA and Pulsar Timing Arrays.",
+    "conclusions": [
+     "High-temperature dimensional reduction integrates out heavy thermal modes, enabling 3D Euclidean lattice Monte Carlo simulations to reliably calculate non-perturbative thermodynamic quantities ($T_c$, surface tension $\times$, latent heat $L$, and nucleation rate $\\Gamma$).",
+     "Coupling scalar fields to relativistic fluid dynamics in real-time simulations is necessary to model out-of-equilibrium bubble wall velocities ($v_w$), sound-wave generation, and turbulent fluid flows.",
+     "Overlapping acoustic sound waves in the plasma typically dominate the gravitational wave signal duration and energy, with peak frequencies determined by the mean bubble separation relative to the Hubble radius.",
+     "Phase transitions near the electroweak scale ($\\,\\sim 100\\text{ GeV}$) redshift into the mHz frequency band targeted by LISA, whereas MeV-to-GeV transitions fall in the nHz band probed by Pulsar Timing Arrays."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While the paper reviews cosmological field and fluid simulation methods, it focuses on early-Universe phase transitions and primordial gravitational waves rather than late-time LSS, modified gravity, or inhomogeneous cosmology.",
+    "tags": [
+     "gravitational waves",
+     "phase transitions",
+     "lattice simulations",
+     "early universe",
+     "LISA"
+    ],
+    "source": "full text",
+    "model": "gemini-3.6-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2502.14667",
+   "title": "Dynamical dark energy with AdS-to-dS and dS-to-dS transitions: Implications for the $H_0$ tension",
+   "link": "https://arxiv.org/abs/2502.14667",
+   "authors": "\u00d6zg\u00fcr Akarsu, Leandros Perivolaropoulos, Anna Tsikoundoura, A. Emrah Y\u00fckselci, Alexander Zhuk",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "type": "replace",
+   "abstract": "We model dark energy with a minimally coupled scalar field whose bounded hyperbolic-tangent potential allows AdS-to-dS, 0-to-dS, and dS-to-dS transitions of the effective cosmological constant. In general relativity, a phantom field can drive a continuous change from negative to positive energy density, realizing $\\Lambda_{\\rm s}$CDM dynamically. A separately conserved canonical field cannot. The density transition lags behind the potential step and is broader because the negative kinetic energy acquired on the step decays through Hubble friction. For a mirror transition in the sharp-step limit, the post-step density is $\\Lambda[1-2(a_{\\rm t}/a)^6]$. $H$ remains continuous, and the redshifts of the potential and density zeros obey $(1+z_{\\rm t})/(1+z_\\dagger)=2^{1/6}$. The field becomes gravitationally repulsive while its density and potential are negative and its pressure is positive. Fixing the physical matter density and the distance to last scattering to Planck-$\\Lambda$CDM values, we obtain an illustrative mirror solution with $H_0=73.04$ km s$^{-1}$ Mpc$^{-1}$, $z_{\\rm t}\\simeq2.12$, and $z_\\dagger\\simeq1.79$. This solution preserves the total null energy condition from recombination to today. At the same fixed anchors, DESI DR2 baryon acoustic oscillation distances favor an earlier transition with $z_\\dagger\\simeq2.9$ and $H_0\\simeq69$ km s$^{-1}$ Mpc$^{-1}$. The bounded potential excludes a Big Rip. Linear perturbations remain regular through the density crossing in our coupled tests. The $k=0$ adiabatic mode conserves the comoving curvature perturbation, and neighboring homogeneous histories with shifted transition times reproduce the long-wavelength curvature response to a compensated scalar seed. The wrong-sign kinetic term limits the model to an effective classical description. Quantum completion and a full likelihood analysis including perturbations remain open."
+  },
+  {
+   "id": "2607.26031",
+   "title": "Minimally modified gravity with Laplacian auxiliary constraints and an inflationary realization",
+   "link": "https://arxiv.org/abs/2607.26031",
+   "authors": "Jakkrit Sangtawee, Antonio De Felice, Khamphee Karwan",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "type": "replace",
+   "abstract": "We construct a minimally modified gravity theory with two tensor degrees of freedom and predictive linear perturbations on a spatially flat Friedmann-Lemaitre-Robertson-Walker background. In the original four-constraint construction, the background equations do not fully determine the homogeneous Lagrange multipliers that enter the quadratic tensor action. Coupling the auxiliary constraints to spatial Laplacians of the multipliers removes this ambiguity while retaining the inhomogeneous scalar constraints. On the nondegenerate branch, no gravitational scalar or vector mode propagates. The tensor dispersion relation generally contains $k^2$ and $k^4$ terms. We study a subclass in which the gravitational Hamiltonian density is proportional to the lapse and contains cubic momentum invariants. The $k^4$ term then vanishes, and a time redefinition absorbs the background lapse. After minimal coupling to a canonical inflaton, the inflaton fluctuation is the only propagating scalar and has unit sound speed. Retaining its effective mass at first order in slow roll modifies the usual horizon-crossing estimate of the scalar tilt and makes the scalar spectrum depend on the tensor speed $c_T$. We derive the superhorizon scalar transfer in slow roll. For a quadratic potential, we solve the full linear mode equations numerically for a range of parameters and two benchmarks. Extrapolating the slow-roll transfer to the end of inflation can substantially underestimate the tensor-to-scalar ratio $r$. Comparison with the observed primordial spectrum requires matching through the subsequent transition. At fixed scalar normalization, $c_T>1$ suppresses the tensor amplitude. Very large $c_T$ also reduces the tensor kinetic coefficient and may lower the perturbative cutoff, which cannot be inferred from the quadratic action alone."
+  },
+  {
+   "id": "2609.05155",
+   "title": "Euclid. XI. A two-point correlation approach to diagnosing star-related systematics in the Euclid spectroscopic survey",
+   "link": "https://arxiv.org/abs/2609.05155",
+   "authors": "Euclid Collaboration : I. Risso (1 and 2 and 3), B. R. Granett (3), E. Branchini (1 and 2 and 3), A. Veropalumbo (3 and 2 and 1), B. Kubik (4), P. Monaco (5 and 6 and 7 and 8), J. Comparat (9), A. Hall (10), N. Aghanim (11), B. Altieri (12), A. Amara (13), S. Andreon (3), N. Auricchio (14), C. Baccigalupi (8 and 6 and 7 and 15), M. Baldi (16 and 14 and 17), A. Balestra (18), S. Bardelli (14), P. Battaglia (14), A. Biviano (6 and 8), M. Bolzonella (14), M. Brescia (19 and 20), S. Camera (21 and 22 and 23), G. Ca\u00f1as-Herrera (24), V. Capobianco (23), C. Carbone (25), J. Carretero (26 and 27), F. J. Castander (28 and 29), M. Castellano (30), G. Castignani (14), S. Cavuoti (20 and 31), A. Cimatti (32), C. Colodro-Conde (33), G. Congedo (10), L. Conversi (34 and 12), Y. Copin (4), F. Courbin (35 and 36 and 37), H. M. Courtois (38), H. Degaudenzi (39), S. de la Torre (40), G. De Lucia (6), H. Dole (11), F. Dubath (39), X. Dupac (12), S. Dusini (41), S. Escoffier (42), M. Farina (43), R. Farinelli (14), S. Ferriol (4), F. Finelli (14 and 44), N. Fourmanoit (42), M. Frailis (6), E. Franceschi (14), M. Fumana (25), L. Gabarra (45), S. Galeotta (6), K. George (46), W. Gillard (42), B. Gillis (10), C. Giocoli (14 and 17), J. Gracia-Carpio (47), A. Grazian (18), F. Grupp (47 and 48), L. Guzzo (49 and 3 and 50), S. V. H. Haugan (51), S. Hemmati (52), W. Holmes (53), F. Hormuth (54), A. Hornstrup (55 and 56), K. Jahnke (57), M. Jhabvala (58), B. Joachimi (59), S. Kermiche (42), A. Kiessling (53), M. K\u00fcmmel (48), M. Kunz (60), H. Kurki-Suonio (61 and 62), A. M. C. Le Brun (63), S. Ligori (23), P. B. Lilje (51), V. Lindholm (61 and 62), I. Lloro (64), M. Magliocchetti (43), G. Mainetti (65), O. Mansutti (6), O. Marggraf (66), M. Martinelli (30 and 67), N. Martinet (40), F. Marulli (68 and 14 and 17), R. J. Massey (69), N. Mauri (32 and 17), E. Medinaceli (14), M. Melchior (70), M. Meneghetti (14 and 17), E. Merlin (18), G. Meylan (71), A. Mora (72), M. Moresco (68 and 14), C. Moretti (6 and 8 and 7), L. Moscardini",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "type": "replace",
+   "abstract": "The Euclid spectroscopic survey will measure galaxy clustering with unprecedented precision, requiring stringent control of observational and instrumental systematics. Star-related effects may contaminate spectroscopic images through photometric persistence and imperfect masking of stars. We characterized their impact on galaxy clustering analyses, focusing on angular features identifiable in the data. We used angular and spatial auto- and cross-correlation statistics. For galaxies, we used mock spectroscopic catalogues from the EuclidLargeMocks in a 330 deg2 region of the Euclid Wide Survey (EWS). For stars, we used Gaia and 2MASS catalogues in the same area. To simulate photometric persistence, we implemented a simplified detector-level model calibrated on spectroscopic measurements and varied its strength to introduce different interloper fractions. For stellar masking, we modelled inconsistencies between the mask applied to the data and to the random catalogue. We measured star-star, galaxy-galaxy, and star-galaxy angular correlation functions using the Landy--Szalay estimator, and quantified deviations from the expected null star-galaxy correlation. We also evaluated the large-scale impact of such systematics through the three-dimensional two-point correlation function (2PCF). Photometric persistence produces a characteristic feature in the star-galaxy angular cross-correlation at scales of order 100\", corresponding to the Euclid dithering pattern and grism dispersion geometry, and a spurious positive signal approximately constant up to 1\u00b0. Star-galaxy cross-correlation can detect residual persistence at contamination levels as low as 10% in a Data Release 1 spectroscopic catalogue. In contrast, stellar-mask mismatches produce strong small-scale angular signatures but have negligible impact on the large-scale 2PCF under realistic EWS conditions."
+  },
+  {
+   "id": "2408.16817",
+   "title": "Dark matter halo properties from spatially integrated HI flux profiles",
+   "link": "https://arxiv.org/abs/2408.16817",
+   "authors": "Tariq Yasin, Harry Desmond",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO"
+   ],
+   "type": "replace",
+   "abstract": "Resolved rotation curves (RCs) are our best probe of the dark matter distribution around individual galaxies. However their acquisition is resource-intensive, rendering them impractical for large-scale surveys and studies at higher redshift. Spatially integrated HI flux profiles on the other hand are observationally abundant and also probe dynamics across the whole HI disc. Despite this, they are typically only studied using the highly compressed linewidth summary statistic, discarding much of the available information. Here we construct a Bayesian model to infer halo properties from the full shape of the spatially integrated 21-cm line profile of a galaxy, utilising all the available information. We validate our model by assessing the consistency of halo parameters obtained from the flux profile with those obtained from RC fits for a sample of 20 galaxies where both are available, finding good agreement provided the profile is not strongly asymmetric. We study the relative constraining power (quantified using the Kullback--Leibler divergence of the posterior from the prior), finding the flux profile inference recovers posteriors on generalised Navarro--Frenk--White halo parameters on average three times tighter than those from the linewidth, and in some cases as tight as those from resolved RCs. Finally we introduce and validate a probabilistic empirical model for the spatial distribution of HI, enabling our model to be applied to datasets for which no spatially resolved HI information is available. As the next generation of HI observatories comes online, our framework will enable mass modelling in new regimes, with particular utility for constraining the dark matter content of galaxies across cosmic time."
+  },
+  {
+   "id": "2611.17833",
+   "title": "Probing the Activity History of Repeating Fast Radio Bursts with Cluster Lensing",
+   "link": "https://arxiv.org/abs/2611.17833",
+   "authors": "Huan Zhou, Kai Liao, Zhengxiang Li, Cheng-Gang Shao",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO"
+   ],
+   "type": "replace",
+   "abstract": "Fast radio bursts (FRBs) are millisecond duration coherent radio transients, some of whose sources repeat, but the nature and active lifetimes of their engines remain uncertain. Strong lensing by galaxy clusters provides a physical lever on this lifetime problem: a short campaign can sample emission epochs of a repeating FRB separated by years, and distinct bursts in different lensed images, given a known relative lens delay, set a lower bound on its active lifetime, whereas delayed copies of a single burst only encode the lens delay. Based on the cluster-lens model of MACS J0717.5+3745, we quantify the accessible range of emission epochs for finite activity episodes, observing windows, and discovery selection. For a source-frame episode of duration \\(100~{\\rm yr}\\) at \\(z_s=2\\) and a source-frame rate of \\(0.1\\,{\\rm h}_{\\rm src}^{-1}\\), a five year campaign conditional on discovery yields a \\(95\\%\\) gain threshold of \\(m_{95}\\simeq25.6\\), corresponding to a source-frame span of \\(L_{95}\\simeq42.6~{\\rm yr}\\). At the population level, combining distinct burst associations with same burst echoes provides a way to test specified activity durations with a finite lens catalogue, e.g., activity durations differing by an order of magnitude can be distinguished with expected Bayes factor above $20$. More broadly, these lensed source frame epochs enable applications beyond activity-duration tests, e.g., linking burst activity to the evolution of the engine and its environment. Galaxy-cluster lensing therefore provides a promising future probe for accessing otherwise unobserved source history and for distinguishing between different activity duration models."
+  },
+  {
+   "id": "2612.31732",
+   "title": "Observationally Inferred Velocity-Dependent J-Factors of the Milky Way Halo for Dark Matter Indirect Detection",
+   "link": "https://arxiv.org/abs/2612.31732",
+   "authors": "Sutirtha Mukherjee",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "hep-ex",
+    "hep-ph"
+   ],
+   "type": "replace",
+   "abstract": "The spatial distribution of gamma rays from dark matter (DM) annihilation is usually assumed to follow an astrophysical $J$-factor which is usually assumed to depend on the square of the density distribution of dark matter along the line-of-sight, which is valid for $s$-wave annihilation. This simple dependence of the $J$-factor can be altered through two main mechanisms: a) velocity dependence of the DM annihilation cross-section, b) inclusion of substructure in the DM halo. Combining these two is non-trivial since the substructures have different velocity dispersions which need to be taken into account when constructing the velocity-dependent $J$-factors. We calculate these factors for three Milky Way mass models, using Eddington inversion techniques in the spherically symmetric approximation and considering orbital anisotropy observed from experimental data and large scale cosmological surveys . In applying these factors to the published Fermi-LAT gamma-ray line-flux limits, the $s$-wave limit at 102~GeV in the $41^\\circ$ region changes from $7.09\\times10^{-28}$ to $2.65\\times10^{-28}$~cm$^3$\\,s$^{-1}$ as increasing complexity of milky way mass models, and inclusion of orbital anisotropy changes the $p$-wave limit by about 10\\%. The same halo models suppress endothermic scattering at the 248~keV LUX-ZEPLIN recoil energy under our adopted boundary conditions. We show that it is crucial to account for the substructure effects when trying to draw inferences of the velocity dependence of the annihilation signal. As with all J-factor inferences, our prediction has a large uncertainty in the region very close to the galactic center due to a poorly constrained inner DM density profile, however, our predictions are robust away from the galactic center."
+  },
+  {
+   "id": "2612.33964",
+   "title": "Holographic warm inflation: an explicit model and its confrontation with the CMB",
+   "link": "https://arxiv.org/abs/2612.33964",
+   "authors": "Rudnei O. Ramos",
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "type": "replace",
+   "abstract": "Warm inflation requires a sustained transfer of energy from the inflaton to a thermal bath without spoiling the flatness of the inflaton potential, a requirement that has made explicit microscopic realizations difficult. Sundrum and Xu have recently proposed that the bath can be a strongly coupled conformal field theory with a five-dimensional gravity dual, to which the inflaton couples derivatively, through a chemical potential for a global charge. We construct an explicit realization of this idea and study its background and perturbation dynamics. The holographic sector is fixed by a consistent truncation of type IIB supergravity, in which the bath is the charged black brane of minimal gauged supergravity and the charge is an $R$-symmetry; four-dimensional gravity is induced as in the Randall--Sundrum II setup, and the inflaton is an $R$-axion with a Kaloper--Sorbo monodromy potential. We compute holographically the finite-frequency response of the bath, which controls the friction, the noise and the kinetic term of the inflaton. The resulting dissipation coefficient is very simple: it is proportional to the inflaton velocity and independent of the temperature. We derive the closed four-dimensional equations for the inflaton, the bath energy density and its charge, together with their linear perturbations. A numerical study of the background and perturbation dynamics allows us to determine a band of viable parameters in the strong dissipative regime of warm inflation, with sub-Planckian field excursions and whose predictions for the scalar spectral index and the tensor-to-scalar ratio agree with the Planck, ACT and SPT data."
+  },
+  {
+   "id": "2612.34172",
+   "title": "Mass Modeling of MaNGA-Selected Dwarf Galaxies",
+   "link": "https://arxiv.org/abs/2612.34172",
+   "authors": "Chengzhang Jiang, Gabriela Canalizo, Haibo Yu",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO"
+   ],
+   "type": "replace",
+   "abstract": "Dark matter is an essential building block driving the evolution of the universe, yet its nature remains elusive. Circular velocity curves provides excellent probes to the underlying dark matter distribution, especially for dwarf galaxies, which tend to be dark-matter-dominated. We present a sample of 216 MaNGA-selected rotating bulgeless dwarf galaxies ($M_{*}\\le10^{9.8}M_{\\odot}$), including 19 hosting active black holes, to investigate the dark matter density profile using uniformly reduced H$\\alpha$ circular velocity curves. We test various dark matter models, namely contracted cold dark matter (CDM), CDM with baryonic feedback (DC14), and self-interacting dark matter (SIDM). The contracted CDM model yields a worse fit compared to the DC14 and the SIDM models, which perform comparably. However, the DC14 model requires concentrations systemically larger than predicted by the cosmological median concentration--mass relation with some galaxies deviating by more than 3$\\sigma$, while the SIDM model follows the relation closely. We rule out large-scale environment as the origin of these elevated DC14 concentrations. The inferred inner slope of the dark matter density profile is systematically steeper than predicted from hydrodynamic simulations, indicating that simulated feedback prescriptions fail to produce cusps as pronounced as observed. No obvious difference in halo mass or concentration is found between galaxies with and without active black holes, though the former host halos show a narrower range of inner density slopes. We conclude that the SIDM model best explains the observed circular velocity profiles for this sample, and that more work is needed to understand feedback processes in shaping the observed dark matter distribution, particularly the role of active black holes. Data products are publicly available at this https URL"
+  }
+ ]
+}
