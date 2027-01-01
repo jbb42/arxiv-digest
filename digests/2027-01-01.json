@@ -1,0 +1,585 @@
+{
+ "date": "2027-01-01",
+ "papers": [
+  {
+   "id": "2612.49192",
+   "title": "Spectral Siren Cosmology with a Redshift Evolving Black Hole Mass Distribution",
+   "link": "https://arxiv.org/abs/2612.49192",
+   "authors": "Abigail Moran, Maximiliano Isi, Will M. Farr",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "Spectral-siren cosmology with gravitational waves relies on features of the binary black hole mass spectrum to constrain the expansion history of the Universe. We investigate how theoretical uncertainty in the mass-spectrum shape affects the joint inference of cosmological and astrophysical parameters, with a particular focus on the impact of redshift evolution on measurements of the Hubble constant, $H_0$. To this end, we simulate gravitational wave observations of black-hole mergers using a parametric population model that allows the position and shape of mass-spectrum peaks to evolve over cosmic time in an astrophysically motivated way. We first analyze GWTC-5 data, and find that the choice of pairing function between primary and secondary black hole masses has an impact on the resulting cosmological inference. We then forecast cosmological constraints for simulated datasets representing observations in $2030$ and $2040$. Accounting for possible redshift evolution in the mass distribution, rather than assuming it to be stationary, introduces significant degeneracies between population-evolution and cosmological parameters, limiting the precision of $H_0$ inference. With O5-like ($2030$) data and fixed $w$ and $\\Omega_m$, we forecast a fractional uncertainty on $H_0$ of $19.6\\%$ when the peaks near $10\\,M_\\odot$ and $35\\,M_\\odot$ are both free to evolve with redshift. The uncertainty falls to $5.6\\%$ if only the high-mass peak is free to evolve. In a population without the low-mass peak, a stationary high-mass peak yields a fractional uncertainty of $6.6\\%$. These results demonstrate that spectral siren cosmology can accommodate redshift evolution in the binary-black-hole mass distribution, but that the precision of cosmological constraints depends critically on the presence of features that remain stationary with redshift.",
+   "ai": {
+    "summary": "Gravitational-wave (GW) detectors measure redshifted masses rather than intrinsic source-frame masses, but known features in the binary black hole (BBH) mass distribution\u2014such as peaks near $10\\,M_\\odot$ and $35\\,M_\\odot$\u2014can serve as statistical 'standard mass rulers' to infer redshifts without electromagnetic counterparts (a technique known as spectral sirens). However, if the underlying stellar evolution or merger channels cause these mass peaks to shift across cosmic time, this astrophysical evolution can mimic cosmological expansion and bias measurements of the Hubble constant ($H_0$). The authors investigate this degeneracy by fitting an astrophysically motivated, redshift-evolving parametric mass model to LVK GWTC-5 data and generating forecasts for O5 (circa 2030) and Cosmic Explorer (circa 2040). They demonstrate that while allowing both peaks to evolve substantially degrades cosmological constraints, having even a single stationary feature is sufficient to anchor the inference of $H_0$ and avoid catastrophic biases.",
+    "conclusions": [
+     "In GWTC-5 data, the choice of pairing function between binary components shifts the inferred $H_0$ by $\\sim 0.5\\sigma$, while spin modeling has a negligible impact on cosmological inference.",
+     "For O5-like data (with fixed $w$ and $\\Omega_m$), letting both mass peaks evolve with redshift inflates the fractional uncertainty on $H_0$ to $19.6\\%$, whereas keeping the low-mass peak stationary achieves $5.6\\%$ precision.",
+     "Ignoring mass-peak evolution when it is physically present can lead to severe systematic biases: in a simulated population with an evolving high-mass peak and no low-mass peak, assuming stationarity excludes the true $H_0$ at $>99\\%$ credibility.",
+     "For Cosmic Explorer (five years, $\\sim 3\\times 10^5$ events), projected constraints reach $0.5\\%$ on $H_0$ if the low-mass peak is stationary and $1.2\\%$ if both peaks evolve (fixing $w$ and $\\Omega_m$), expanding to $3.5\\%$ when varying all cosmological parameters."
+    ],
+    "relevance": 1,
+    "relevance_reason": "The paper focuses on gravitational wave population modeling and spectral siren cosmology ($H_0$ inference), which falls under the low-relevance category of the profile compared to non-linear structure formation, modified gravity emulators, and inhomogeneous cosmology.",
+    "tags": [
+     "gravitational waves",
+     "spectral sirens",
+     "Hubble constant",
+     "black hole mass function"
+    ],
+    "source": "full text",
+    "model": "gemini-3.7-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49201",
+   "title": "Stretched by the cosmic tides: oriented CMB lensing of cosmic voids from BOSS to DESI quasars",
+   "link": "https://arxiv.org/abs/2612.49201",
+   "authors": "Mart\u00edn Richarte, Diego G. Lambas",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "We study the anisotropy of the mass distribution around cosmic voids with the CMB lensing convergence maps of Planck PR4 and ACT DR6. The lensing convergence of voids is usually averaged in circular annuli, which removes any anisotropy. Here, we orient each void by the axis of least compression of the projected tidal field of the surrounding galaxies before stacking. We identify voids with a spherical void finder in BOSS DR12 galaxies at $0.15<z<0.60$ and in DESI DR1 quasars at $1<z<2$, measure the tidal field with the BOSS galaxies and with the DESI emission-line galaxies and quasars, and compare the convergence quadrupole with $\\Lambda$CDM templates built in the same way from the AbacusSummit light cones. For 9\\,826 BOSS voids we find the PR4 quadrupole at $3.8\\sigma$, with an amplitude relative to the template of $A=0.81\\pm0.19$. For 10\\,384 quasar voids we find it at $4.9\\sigma$ with PR4, once the tidal field is measured relative to the DR1 random catalogs, and PR4 and ACT together give $A=0.79\\pm0.14$, a $5.6\\sigma$ detection. In both samples the signal originates in the walls at 1.5--2.5 void radii; we test that the $45^\\circ$ component is null and that no stacking realization with shuffled orientations reaches this amplitude. Quasar voids with the strongest tides give $A=1.10\\pm0.24$, against $0.54\\pm0.22$ for the weakest tides. In the simulations, we find that the most massive clusters around a void lie at the ends of its axis of least compression. Thus, matter outflows faster in the perpendicular direction to the void major axis. Our results show how the mass around voids organizes along the tidal field principal axes in the redshift range $z=0.15$ to $z=2$ and with amplitudes in general agreement with the $\\Lambda$CDM predictions",
+   "ai": {
+    "summary": "Cosmic voids are shaped by the large-scale tidal forces of the surrounding cosmic web, but traditional void lensing analyses average signals in circular annuli and wash out this directional information. The authors measure the CMB lensing convergence quadrupole (the $\\cos 2\\phi$ anisotropy) from Planck PR4 and ACT DR6 around voids identified in BOSS DR12 galaxies ($z \\sim 0.15-0.60$) and DESI DR1 quasars ($z \\sim 1-2$). Instead of relying on noisy individual void shapes, they orient each void along the stretching axis (least-compression eigenvector) calculated from the surrounding galaxy/quasar tidal field. Comparing their stacked measurements against $\\Lambda$CDM mock templates from the AbacusSummit simulations, they confirm that the mass in void walls aligns robustly with the cosmic tidal field across cosmic time.",
+    "conclusions": [
+     "Detected the CMB lensing quadrupole at $3.8\\sigma$ for BOSS voids ($A = 0.81 \\pm 0.19$) and at $5.6\\sigma$ for DESI quasar voids ($A = 0.79 \\pm 0.14$ combining Planck PR4 and ACT DR6), fully consistent with $\\Lambda$CDM.",
+     "The anisotropic mass signal originates in the void walls at $1.5-2.5$ void effective radii rather than the underdense interior, and the quadrupole amplitude doubles for voids situated in the strongest tidal fields.",
+     "Systematic and null tests passed: the $45^\\circ$ parity-odd quadrupole component $\\kappa_{\\bar{2}}$ is consistent with zero, and randomly scrambled void orientations yield no significant detection.",
+     "AbacusSummit simulations indicate that the most massive galaxy clusters reside preferentially at the tips of the least-compression axis, driving faster perpendicular matter outflow and creating the observed wall quadrupole."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While of general interest for cosmic void phenomenology and weak lensing, this paper focuses on observational $\\Lambda$CDM CMB lensing stacks rather than beyond-$\\Lambda$CDM emulators, relativistic effects, or inhomogeneous cosmology models.",
+    "tags": [
+     "cosmic voids",
+     "CMB lensing",
+     "tidal field",
+     "DESI",
+     "BOSS"
+    ],
+    "source": "full text",
+    "model": "gemini-3.8-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49415",
+   "title": "WI2easy 2.0: Mathematica and Fortran programs for the primordial spectrum of warm inflation",
+   "link": "https://arxiv.org/abs/2612.49415",
+   "authors": "Gabriel S. Rodrigues, Rudnei O. Ramos",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph",
+    "hep-th"
+   ],
+   "type": "new",
+   "abstract": "In warm inflation the inflaton dissipates energy into a radiation bath while the universe expands. When the dissipation coefficient depends on the temperature, the inflaton and radiation perturbations are coupled, and the curvature spectrum has to be computed numerically for each model. We present the second release of WI2easy, which does this for any single-field potential and any dissipation coefficient which can be a function of temperature and/or inflaton field amplitude. This release has two programs that solve the same equations, offer the same options and write the same files: a Mathematica package, designed for ease of use, and a Fortran program with OpenMP and an optional graphical interface, designed for speed. For a chosen dissipation ratio at the pivot scale, one command finds the background, normalizes the potential to the observed amplitude on the numerical spectrum, and returns the scalar spectrum, its tilt and running, and the tensor-to-scalar ratio. The perturbations are described by a deterministic equation for their covariance matrix. We explain how to use both programs and how to add a new potential or dissipation coefficient. We provide examples of results obtained by each code.",
+   "ai": {
+    "summary": "In warm inflation, unlike standard cold inflation where the inflaton field is isolated, the inflaton continuously dissipates energy into a thermal radiation bath ($T > H$) during expansion, making primordial perturbations primarily thermal rather than quantum. When the dissipation coefficient $\\Upsilon(\\phi, T)$ depends on temperature, temperature fluctuations alter the friction acting on the inflaton, coupling the inflaton and radiation perturbations and boosting the curvature power spectrum by a non-analytic factor $G(Q)$ (where $Q = \\Upsilon/3H$). The authors present WI2easy 2.0, a pair of equivalent programs\u2014a Mathematica package for ease of use and an OpenMP-parallelized Fortran 2008 code with an optional browser-based GUI for fast parameter scans\u2014that numerically compute the primordial scalar and tensor spectra for any single-field potential and dissipation law. Rather than averaging many stochastic realizations, the codes solve a deterministic differential equation for the perturbation covariance matrix, automatically normalize the potential to the observed scalar amplitude at the pivot scale, and integrate modes directly to obtain the spectral index $n_s$, its running $\\alpha_s$, and the tensor-to-scalar ratio $r$ without relying on $G(Q)$ fits.",
+    "conclusions": [
+     "The Mathematica and Fortran programs solve identical equations and write the same output files, agreeing to better than $10^{-6}$ in both the spectrum amplitude and the spectral index $n_s$, as well as agreeing with the independent code DSWIM.",
+     "Convergence tests on a quartic potential with $\\Upsilon \\propto T^3$ show numerical errors below $10^{-3}$ in the growth factor $G$ and $\\sim 10^{-6}$ in $n_s$, with the potential normalized to the observed amplitude ($2.105 \\times 10^{-9}$ at $k_* = 0.05\\,\\mathrm{Mpc}^{-1}$) within $0.2\\%$.",
+     "Bypassing $G(Q)$ fits allows the study of non-power-law dissipation coefficients such as $\\Upsilon \\propto T^3/(\\mu^2 + T^2)$, revealing features in $n_s$ that do not appear in pure power-law dissipation models.",
+     "The Fortran implementation evaluates typical parameter points in under a second and exports full $P_{\\mathcal{R}}(k)$ tables suitable for input into Boltzmann and MCMC codes like CAMB and CosmoMC."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "warm inflation",
+     "primordial power spectrum",
+     "cosmological perturbations",
+     "numerical code"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.50140",
+   "title": "Photometric Selection and the Color Dependence of the Cosmic Quasar Dipole",
+   "link": "https://arxiv.org/abs/2612.50140",
+   "authors": "Ananya Mukherjee, Sayantan Bhattacharya",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "type": "new",
+   "abstract": "Quasar counts from CatWISE2020 show a dipole roughly twice as large as expected from Solar System motion relative to the cosmic microwave background, and this dipole changes with infrared color, $W1-W2$. On 132,349 shared DESI quasars, the CatWISE2020 (C) minus Legacy Surveys (L) red-fraction dipole ($W1-W2 \\geq 1.10$) differs by $+3.86 \\pm 0.69$ percentage points ($\\mathrm{pp}$) along the color-trend axis, with $+2.00 \\pm 0.44\\,\\mathrm{pp}$ along the Galactic anticenter after excluding DESI quasar matches from shared infrared candidates. The dipole predicted from DESI quasar photometric offsets lies $45^\\circ \\pm 15^\\circ$ from the observed excess but projects to $+0.96 \\pm 0.21\\,\\mathrm{pp}$ along it, close to the measured $0.95 \\pm 0.27\\%$. Directly reselecting the optically matched infrared sample across $14{,}461\\,\\mathrm{deg}^2$, however, gives a $\\mathrm{C}-\\mathrm{L}$ projection along the excess of only $+0.07 \\pm 0.14\\,\\mathrm{pp}$ ($+1.69 \\pm 0.34\\%$ versus $+1.62 \\pm 0.38\\%$; $+0.82 \\pm 0.46\\%$ and $+0.64 \\pm 0.49\\%$ with foreground and depth templates). Making $W1$ fainter by $10\\,\\mathrm{mmag}$ raises infrared counts by $1.28 \\pm 0.02\\%$ but lowers DESI quasar counts by $0.40 \\pm 0.04\\%$, so spectroscopic calibrations can give the wrong sign. Switching WISE reductions alters color dipoles without removing the baseline excess, motivating independent calibration with deeper space-based infrared surveys.",
+   "ai": {
+    "summary": "The cosmic quasar dipole\u2014an anisotropy in overall quasar counts expected from Solar System motion relative to the cosmic microwave background (CMB)\u2014has been measured in CatWISE2020 mid-infrared data to be roughly twice as large as predicted by standard $\\Lambda$CDM, while also displaying a puzzling dependence on infrared color ($W1-W2$). To test whether these anomalies stem from photometric pipeline systematics, the authors compare CatWISE2020 point-source photometry against forced WISE photometry from the DESI Legacy Imaging Surveys DR9 using 132,349 shared DESI quasars and over 4.5 million infrared candidates across $14,461\\text{ deg}^2$. They find that choice of photometric processing (such as deblending and background subtraction) shifts the red-fraction dipole by up to $+3.86 \\pm 0.69$ percentage points and that simple magnitude shifts impact broad infrared targets and spectrally confirmed quasars in opposite directions. However, switching reductions leaves the baseline count dipole excess essentially intact ($+1.69\\%$ vs $+1.62\\%$), demonstrating that photometric pipeline systematics explain the color variation of the dipole but do not resolve the primary dipole excess anomaly.",
+    "conclusions": [
+     "Photometric reduction pipeline choices introduce significant artificial color dipoles: switching from CatWISE2020 to Legacy Surveys DR9 shifts the red-fraction ($W1-W2 \\ge 1.10$) dipole by $+3.86 \\pm 0.69$ percentage points along the color-trend axis for shared DESI quasars.",
+     "Making the $W1$ band fainter by $10\\text{ mmag}$ increases total matched infrared counts by $+1.28 \\pm 0.02\\%$ but decreases nested DESI quasar counts by $-0.40 \\pm 0.04\\%$, showing that spectroscopic calibration samples can give the wrong sign for photometric selection effects if source densities near boundary cuts differ.",
+     "The baseline quasar count-dipole excess persists regardless of photometric reduction ($+1.69 \\pm 0.34\\%$ for CatWISE vs $+1.62 \\pm 0.38\\%$ for Legacy Surveys DR9 along the excess axis), proving that while reduction pipeline choices explain the color dependence of the dipole, they do not remove the primary cosmic dipole excess."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While large-scale quasar dipole measurements provide background context for testing cosmological isotropy, this paper focuses on mid-infrared photometric processing systematics rather than non-linear emulators, modified gravity, or inhomogeneous cosmology models.",
+    "tags": [
+     "cosmic dipole",
+     "quasar count dipole",
+     "photometric systematics",
+     "CatWISE",
+     "DESI"
+    ],
+    "source": "full text",
+    "model": "gemini-3.6-flash",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.50622",
+   "title": "Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology",
+   "link": "https://arxiv.org/abs/2612.50622",
+   "authors": "Ji-Yu Song, Xin Zhang",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "We introduce \"cosmic-web sirens,\" a new class of standard sirens that take redshifts from the three-dimensional cosmic web. Standard dark-siren analyses model uncataloged galaxies as a uniform background, losing this structure. We recover it by Wiener filtering the observed galaxies. With 302 GWTC-6.0 dark sirens and GLADE+, DES-Y6, and DESI DR1, we measure $H_0$ to 14%, 11% tighter than the LVK dark-siren baseline and 6% tighter than uniform completion of these catalogs. Paired with Stage-IV galaxy surveys, post-O5 GW detectors can reach below 2% on $H_0$, enough to arbitrate the Hubble tension.",
+   "ai": {
+    "summary": "Gravitational-wave (GW) mergers without electromagnetic counterparts, known as dark sirens, measure luminosity distances directly from general relativity but rely on galaxy catalogs to statistically infer their redshifts and constrain the Hubble constant $H_0$. Standard dark-siren analyses model uncataloged galaxies in incomplete surveys as a uniform background, erasing large-scale cosmic structure and forcing heavy reliance on features in the binary black hole mass distribution (spectral sirens) that are degenerate with cosmology. To preserve this structure, the authors introduce cosmic-web sirens: they apply 3D Wiener filtering to observed galaxies from GLADE+, DES-Y6, and DESI DR1 to reconstruct the underlying matter density field (walls and voids) and map it via an analytic lognormal model into a host prior for uncataloged galaxies with a free bias parameter $b_{\\rm out}$. Applied to 302 GWTC-6.0 dark sirens, the method tightens the $H_0$ measurement over uniform catalog completion, and N-body lightcone forecasts show that pairing post-O5 GW detectors with Stage-IV spectroscopic surveys (such as DESI or Euclid) can reach sub-2\\% precision on $H_0$ even in dynamical dark energy or evolving-mass scenarios.",
+    "conclusions": [
+     "Applying cosmic-web completion to 302 GWTC-6.0 dark sirens with GLADE+, DES-Y6, and DESI DR1 yields $H_0 = 70.4^{+11.7}_{-8.4}~{\\rm km}~{\\rm s}^{-1}~{\\rm Mpc}^{-1}$ ($14.3\\%$ precision), tightening constraints by $5.8\\%$ over uniform completion of the same four catalogs and $11.2\\%$ over the LVK DES baseline ($10.3\\%$ when combined with GW170817).",
+     "Current data give an uncataloged-galaxy bias of $b_{\\rm out} = 0.46^{+0.66}_{-0.37}$ and a Bayes factor $\\ln\\mathcal{B}_{\\rm Wiener/Uniform} = -1.45$, meaning there is not yet a global statistical preference over uniform completion, though the best-localized events ($V_{90} \\lesssim 10^6~{\\rm Mpc}^3$) already show clear redshift anchoring on reconstructed walls and voids.",
+     "MICECAT v2.0 N-body lightcone tests demonstrate that cosmic-web completion improves $H_0$ precision by factors of $1.3$ to $7.1$ once GW localization volumes fall below $V_{90} \\lesssim 10^6~{\\rm Mpc}^3$ (resolving tens-of-Mpc walls and voids) with galaxy redshift errors $\\sigma_z/(1+z) \\lesssim 0.01$, while $b_{\\rm out}$ absorbs mismatches in host luminosity vs. halo-mass weighting.",
+     "Forecasts for one year of the post-O5 A#-HLVKI detector network paired with a Stage-IV spectroscopic survey achieve $1.6\\%$ precision on $H_0$ in flat $\\Lambda$CDM (versus $2.7\\%$ for uniform completion), and maintain $2.9\\%\\text{--}3.5\\%$ precision in $w$CDM, CPL ($w_0 w_a$), and evolving-mass models while halving uncertainties on $w$ and $w_0$."
+    ],
+    "relevance": 1,
+    "relevance_reason": "This gravitational-wave dark-siren paper connects to the Hubble tension, dynamical dark energy ($w_0 w_a$), and Stage-IV large-scale structure surveys like DESI and Euclid, but its Wiener-filtering and GW likelihood focus is only loosely related background to the student's core work on beyond-\\Lambda CDM simulations, emulators, and inhomogeneous GR.",
+    "tags": [
+     "standard sirens",
+     "Hubble tension",
+     "cosmic web",
+     "DESI",
+     "dynamical dark energy"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.50629",
+   "title": "A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network",
+   "link": "https://arxiv.org/abs/2612.50629",
+   "authors": "Wen Yao, Yukang Xie, Nan Liang",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs) with 15 years of the Fermi-GBM compilation at high-redshift up to $z \\sim 8$ and angular diameter distances from baryon acoustic oscillation (BAO) samples with the Sloan Digital Sky Survey (SDSS) and the Dark Energy Spectroscopy Instrument (DESI) DR2 measurements. We use the loss combines a chi-square term based on the observational covariance Kullback--Leibler (KL) divergence to obtain mean reconstructions and pointwise predicted uncertainty bands in both distance sectors. We find significant DDR deviation within $3\\sigma$ over the redshift range at $1.3\\lesssim z\\lesssim 2.5$ with DES+Fermi+DESI; whereas no significant DDR deviation within $3\\sigma$ over the redshift range with DES+Fermi+SDSS. These features motivate a careful treatment of reconstruction uncertainty and sparse angular diameter distance data when applying neural networks to model-independent DDR tests.",
+   "ai": {
+    "summary": "The Cosmic Distance Duality Relation (DDR) is a fundamental prediction of metric theories of gravity, linking luminosity distance ($D_L$) and angular diameter distance ($D_A$) via the relation $D_L = D_A(1+z)^2$. The authors perform a model-independent, non-parametric test of this relation using Artificial Neural Networks (ANNs) to reconstruct distance functions from DES Dovekie Type Ia supernovae, high-redshift Fermi-GBM gamma-ray bursts, and BAO measurements from SDSS and DESI. By comparing the reconstructed distance sectors, they investigate potential deviations from the standard relation, finding that results are sensitive to the choice of BAO dataset and the sparsity of high-redshift data. This work highlights the importance of rigorous uncertainty quantification when using machine learning for cosmological model testing.",
+    "conclusions": [
+     "The analysis finds a significant deviation from the standard DDR within $3\\sigma$ in the redshift range $1.3 \\lesssim z \\lesssim 2.5$ when using DES+Fermi+DESI data.",
+     "No significant deviation from the DDR is found within $3\\sigma$ when using DES+Fermi+SDSS data, suggesting the results are sensitive to the specific BAO sample used.",
+     "The authors caution that these findings should not be interpreted as a physical violation of the DDR, but rather as a motivation for more robust treatment of reconstruction uncertainties and data sparsity in non-parametric cosmological tests."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While the paper uses ANN-based reconstruction methods relevant to emulator development, the focus is on observational cosmology and testing the DDR rather than the non-linear structure formation or modified gravity simulations central to your PhD project.",
+    "tags": [
+     "DDR",
+     "machine learning",
+     "BAO",
+     "supernovae",
+     "cosmology"
+    ],
+    "source": "full text",
+    "model": "gemini-3.1-flash-lite",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.51124",
+   "title": "Primordial magnetic fields through the Reheating conductivity gap",
+   "link": "https://arxiv.org/abs/2612.51124",
+   "authors": "Arko Bhaumik, Nilanjandev Bhaumik, Suddhasattwa Brahma",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "type": "new",
+   "abstract": "The magnetic fields observed on cosmological scales, often explained with inflationary magnetogenesis mechanisms, are one of the most compelling avenues to probe the early universe. On the other hand, predicting observable quantities requires that we also take into account the post-inflationary evolution of the magnetic and electric fields generated during inflation. Working with simple Ratra-type models of magnetogenesis, we show that the uncertainty in the pre-BBN expansion and conductivity histories can shape observable primordial magnetic fields (PMFs) even on scales that later obey flux freezing. We perform exact mode-matching of the gauge field and its time derivative at the end of inflation, modeling the reheating stage with a constant effective equation of state and negligible conductivity. This reveals a scale-dependent redistribution of energy between the electric and magnetic sectors, governed by the non-conformal coupling. In the post-reheating radiation-dominated era, this modified spectrum survives via magnetic flux-freezing, substantially altering the late-time estimate of the observable PMF.",
+   "ai": {
+    "summary": "Primordial magnetic fields (PMFs) generated during cosmic inflation are a leading explanation for the large-scale magnetic fields observed in galaxies and the intergalactic medium. Standard analyses usually assume that right after inflation, the universe immediately becomes a highly conducting radiation-dominated plasma where electric fields are damped and magnetic flux is frozen in, simply redshifting as $a^{-4}$. However, between the end of inflation and Big Bang Nucleosynthesis lies a poorly constrained reheating phase where electrical conductivity may be negligible for a finite conductivity gap. In this paper, the authors model this low-conductivity reheating epoch (with a constant equation of state $0 \\le w \\le 1$) and perform exact mode-matching of the electromagnetic gauge field and its time derivative across the end of inflation for a Ratra-type magnetogenesis model. They show that preserving the relative phase between the mode and its derivative reveals a scale-dependent redistribution of energy between the electric and magnetic sectors, which subsequently freezes in during radiation domination and can substantially alter present-day PMF predictions.",
+    "conclusions": [
+     "Matching the gauge-field mode function $A_k$ and its derivative $A_k'$ at the end of inflation (rather than just matching power spectra) captures a phase-sensitive interference term ($\\propto \\cos\\Delta\\phi_k$) that governs energy transfer between electric and magnetic fields during a zero-conductivity reheating gap.",
+     "While the total electromagnetic energy density ($P_B + P_E$) redshifts strictly as $a^{-4}$ during the gap, the individual spectra exchange power: for negative Ratra coupling indices ($n < 0$), initially dominant electric energy converts into magnetic power, whereas for $n > 0$ the electric sector can be enhanced on subhorizon reheating scales.",
+     "On modes that remain superhorizon at the end of reheating, outer parameter branches ($|n| > 1/2$) yield a scale-independent enhancement in the weaker electromagnetic sector.",
+     "Once a highly conducting radiation-dominated plasma forms, the electric field is exponentially damped and the modified magnetic spectrum freezes in, potentially enhancing late-time PMF strengths significantly (especially for $n < -1/2$), though consistent models must separately control electric-field backreaction during inflation."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "primordial magnetic fields",
+     "inflationary magnetogenesis",
+     "reheating",
+     "early universe"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49194",
+   "title": "Gravitational production of Dark Radiation during Reheating",
+   "link": "https://arxiv.org/abs/2612.49194",
+   "authors": "Basabendu Barman, Kousik Loho, \u00d3scar Zapata",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "type": "cross",
+   "abstract": "We study the perturbative production of dark radiation (DR) of different spins, via exchange of a massless graviton as well as through their explicit coupling to gravity during reheating after inflation. Assuming reheating occurs in a monomial inflaton potential, we derive bounds on the reheating temperature from current and future CMB measurements, considering purely gravitational production of both DR and the Standard Model radiation bath. We find that minimal gravitational reheating is strongly disfavoured by the overproduction of scalar and graviton DR and inflationary primordial gravitational waves, while non-minimal couplings can substantially relax these constraints.",
+   "ai": {
+    "summary": "After inflation ends, the Universe is cold and dominated by an oscillating scalar field (the inflaton), requiring a reheating phase to transfer its energy into the hot Standard Model (SM) plasma. Even if the inflaton and a hidden dark radiation (DR) sector\u2014extra relativistic species beyond SM neutrinos, parameterized by $\\Delta N_{\\rm eff}$\u2014have no direct non-gravitational couplings, gravity couples universally to all energy-momentum tensors and can produce both sectors. The authors model perturbative gravitational reheating in an $\\alpha$-attractor T-model potential ($V(\\phi) \\propto \\phi^k$ during oscillations) by solving coupled Boltzmann equations for the inflaton, SM radiation, and DR of spins 0, 1/2, 1, and 2 (gravitons) generated from both the inflaton condensate and SM thermal bath scattering. Comparing their results against current (e.g., Planck) and future (e.g., CMB-HD) CMB bounds on $\\Delta N_{\\rm eff}$, they determine when purely gravitational reheating is viable and how explicit non-minimal couplings to gravity alter the constraints.",
+    "conclusions": [
+     "In minimal gravitational reheating (no explicit curvature couplings), the potential exponent must satisfy $k > 4$ for radiation to eventually dominate and $k > 8$ to reach a reheating temperature above Big Bang nucleosynthesis ($T_{\\rm rh} \\gtrsim 4\\text{ MeV}$; for $k=8$, $T_{\\rm rh} \\simeq 3.4 \\times 10^{-2}\\text{ MeV}$).",
+     "In the minimal case, DR production is dominated by scattering of the oscillating inflaton condensate rather than thermal bath scattering, though tree-level condensate production vanishes for massless spin-1/2 and spin-1 DR.",
+     "Minimal gravitational reheating is strongly disfavoured because inflaton scattering overproduces spin-0 and spin-2 (graviton) DR, which together with inflationary primordial gravitational waves violates CMB $\\Delta N_{\\rm eff}$ bounds.",
+     "Adding non-minimal couplings to gravity (such as $\\xi_h$ for the SM Higgs or $\\xi_S$ for scalar DR) makes both thermal and condensate channels important, substantially relaxes the DR and gravitational-wave constraints, and allows CMB $\\Delta N_{\\rm eff}$ measurements to constrain $T_{\\rm rh}$ from a few MeV up to many orders of GeV."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "reheating",
+     "dark radiation",
+     "inflation",
+     "gravitational production",
+     "CMB"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49236",
+   "title": "Scalaron-Higgs Inflation and an Axion-like Mode from Fermion Condensation",
+   "link": "https://arxiv.org/abs/2612.49236",
+   "authors": "Jinglong Liu, Tucker Manton, Antonino Marciano",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "type": "cross",
+   "abstract": "Scalaron--Higgs inflation is a well-studied scenario, as both the $R^2$ term and the non-minimal scalar-curvature coupling are generically induced by one-loop quantum corrections in curved spacetime. In this paper, we propose a composite realization in which the Higgs-like scalar emerges dynamically as the radial mode of a fermion condensate coupled to the Wilsonian effective theory of the gravitational conformal factor. Starting from Einstein--Cartan--Holst gravity, integrating out non-propagating torsion induces four-fermion interactions that can support condensation in a selected attractive channel, described by a complex gap field $A \\equiv \\rho e^{i\\gamma^5\\theta}$ that shifts the effective curvature coupled to the conformal mode to $R_{\\rm eff} = R - \\rho^2/(2\\lambda M_{\\rm Pl}^2)$. Within a restricted local matching ansatz $f(R_{\\rm eff}) = R_{\\rm eff} + R_{\\rm eff}^2/(6M^2)$, the radial condensate acquires a non-minimal curvature coupling and a quartic interaction. Transforming from the Jordan frame to the Einstein frame yields a coupled two-field action on a curved field space with a deformed Starobinsky plateau. We further show how the angular mode of the same fermion condensate can acquire axion-like couplings to gauge and gravitational fields through axial anomalies.",
+   "ai": {
+    "summary": "Starobinsky ($R^2$) inflation and non-minimal Higgs inflation are two leading models of cosmic inflation favored by CMB observations, and combining them into scalaron-Higgs inflation naturally raises the theory's unitarity cutoff to the Planck scale. Rather than invoking a fundamental Higgs scalar, the authors propose a composite realization starting from Einstein-Cartan-Holst gravity, where integrating out non-propagating spacetime torsion induces four-fermion interactions that cause fermions to condense into a macroscopic gap field $A = \\rho e^{i\\gamma^5\\theta}$ (analogous to Nambu-Jona-Lasinio condensation). Isolating the gravitational conformal mode shows that this condensate shifts the effective curvature to $R_{\\rm eff} = R - \\rho^2/(2\\lambda M_{\\rm Pl}^2)$, so a local Wilsonian $f(R_{\\rm eff}) = R_{\\rm eff} + R_{\\rm eff}^2/(6M^2)$ ansatz automatically generates a non-minimal curvature coupling and a quartic interaction for the radial mode $\\rho$. Transforming to the Einstein frame yields a coupled two-field inflationary system with a deformed Starobinsky plateau, while the angular phase $\\theta$ provides an axion-like mode that can couple to gauge and gravitational fields via axial anomalies.",
+    "conclusions": [
+     "Integrating out torsion and adopting a local $f(R_{\\rm eff}) = R_{\\rm eff} + R_{\\rm eff}^2/(6M^2)$ matching ansatz dynamically induces a non-minimal coupling $\\xi = 1/(6\\lambda M^2)$ and a quartic $\\rho^4$ interaction for the radial fermion condensate, reproducing a scalaron-Higgs structure without a fundamental scalar.",
+     "In a benchmark stationary-valley reduction ($\\Lambda = 10^{-3}M_{\\rm Pl}$, $N=24$, $\\Phi_c = 3$) normalized to the Planck scalar amplitude $A_s \\simeq 2.10 \\times 10^{-9}$ (giving $\\alpha_R(\\mu_*) \\simeq 5.52 \\times 10^8$), the model predicts $n_s \\simeq 0.9649$ and $r \\simeq 0.00355$, in agreement with Planck 2018 and BICEP/Keck constraints.",
+     "In the illustrative solution, the pivot scale exits in the symmetric phase ($\\Phi_* \\simeq 77.08 > \\Phi_c$) and condensation occurs only $\\Delta N \\simeq 0.780$ $e$-folds before the end of inflation, though a full multi-field treatment is still needed to track perturbations across the transition.",
+     "Because the gravitational and NJL sectors preserve axial symmetry, the condensate phase $\\theta$ acts as a pseudo-Goldstone boson that can realize a composite QCD axion or a parity-violating Chern-Simons coupling $\\theta R\\widetilde{R}$ in the presence of suitable color or gravitational anomalies."
+    ],
+    "relevance": 1,
+    "relevance_reason": "This paper focuses on early-universe inflation model building and particle-physics mechanisms (fermion condensation and axion-like modes), which is low-relevance background for your profile despite using an $f(R)$ Starobinsky-like term and briefly speculating about late-time dark energy.",
+    "tags": [
+     "inflation",
+     "f(R)",
+     "scalaron-Higgs",
+     "fermion condensation",
+     "axion"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.49812",
+   "title": "Self-Similar Particle Dynamics in Dark Matter Microhalos: From Prompt Cusps to NFW-like Profiles",
+   "link": "https://arxiv.org/abs/2612.49812",
+   "authors": "Abineet Parichha, Stephane Colombi, Shohei Saga, Atsushi Taruya",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO"
+   ],
+   "type": "cross",
+   "abstract": "We use three-dimensional \\(N\\)-body simulations to study the monolithic growth of cold dark matter microhalos. The simulated halos form prompt cusps $\\rho \\propto r^{-\\alpha_{\\rho}}$ with \\( \\alpha_{\\rho} \\in [1.44, 1.61]\\) before major mergers, consistent with the characteristic \\(-1.5\\) slope found in previous work. The pseudo-phase-space density exhibits two approximate power-law regimes, \\(\\rho/\\sigma^3\\propto r^{-2.25}\\) in the interior and \\(\\rho/\\sigma^3\\propto r^{-1.875}\\) farther out. The measured velocity anisotropy, \\(\\beta_V \\equiv 1-\\sigma_t^2/(2\\sigma_r^2)\\), is weak in the cusp (\\(0\\lesssim\\beta_V\\lesssim0.2\\)), indicating substantial isotropization with a small residual radial bias, and rises to \\(0.6\\lesssim\\beta_V\\lesssim1\\) in the outer halo, where infall is predominantly radial. After collapse and relaxation, particle trajectories approach self-similar behaviour, with nearly constant apoapsis radii \\(r_{\\rm a}\\) and orbital frequencies \\(\\nu\\) over time. In the cusp region, these quantities scale with the initial Lagrangian distance \\(q\\) as \\(r_{\\rm a}\\propto q^2\\) and \\(\\nu\\propto q^{-3/2}\\). We reconstruct the halo density profiles by combining these orbital scalings with an ellipsoidal model of the Lagrangian mass distribution and mass deposition kernels that weight each orbit by the fraction of time it spends inside a given radius. The shell-confined (\\(\\beta_V\\to-\\infty\\)) and purely radial (\\(\\beta_V\\to1\\)) limits yield inner density slopes of \\(-1.5\\) and \\(-2\\), respectively. The measured profiles typically lie between these limits. A Keplerian kernel that accounts for the incomplete velocity isotropization via finite periapses improves the agreement. Beyond the cusp, the logarithmic slope of \\(r_{\\rm a}(q)\\) varies with \\(q\\), yielding Navarro--Frenk--White-like outer density profiles in the reconstructions.",
+   "ai": {
+    "summary": "This paper investigates how the earliest cold dark matter (CDM) structures, known as microhalos near the free-streaming cutoff scale, collapse from smooth initial density peaks into dense central \"prompt cusps\" and eventually evolve toward universal Navarro-Frenk-White (NFW) profiles. Using high-resolution 3D adaptive-mesh-refinement $N$-body simulations (RAMSES) of both realistic $\\Lambda$CDM boxes and idealized three-sine-wave collapses, the authors track individual particle trajectories through shell crossing into the multistream regime. They measure how relaxed orbital properties\u2014specifically the maximum orbital radius (apoapsis $r_{\\rm a}$) and orbital frequency $\\nu$\u2014scale with initial Lagrangian position $q$, and combine these scalings with ellipsoidal mass-deposition kernels to analytically reconstruct the halo density profiles. The results provide a unified dynamical picture linking initial perturbation geometry, asymptotically self-similar particle orbits, and the transition from $-3/2$ prompt cusps to NFW-like outer halos.",
+    "conclusions": [
+     "Simulated CDM microhalos form prompt cusps with inner density slopes $\\alpha_\\rho \\in [1.44, 1.61]$ (consistent with $\\rho \\propto r^{-3/2}$) that remain dynamically stable during monolithic growth; major mergers shallow the total inner profile, though original cusp particles largely retain their slope.",
+     "The pseudo-phase-space density $\\rho/\\sigma^3$ exhibits two power-law regimes ($\\propto r^{-2.25}$ in the cusp and $\\propto r^{-1.875}$ farther out), while velocity anisotropy $\\beta_V$ rises from near-isotropic in the cusp ($0 \\lesssim \\beta_V \\lesssim 0.2$) to predominantly radial infall in the outer halo ($0.6 \\lesssim \\beta_V \\lesssim 1$).",
+     "After initial violent relaxation, particle trajectories approach self-similarity with nearly constant apoapses and frequencies that scale with initial Lagrangian distance as $r_{\\rm a} \\propto q^2$ and $\\nu \\propto q^{-3/2}$ in the cusp region.",
+     "Reconstructing the density profile from $r_{\\rm a}(q)$ using a Keplerian orbital kernel (which accounts for incomplete isotropization via finite periapses) matches the simulated inner slopes between $-1.5$ and $-2$, while a running slope of $r_{\\rm a}(q)$ caused by a finite infalling mass reservoir naturally produces NFW-like outer profiles."
+    ],
+    "relevance": 1,
+    "relevance_reason": "While the paper focuses on standard $\\Lambda$CDM microhalo internal structure rather than beyond-$\\Lambda$CDM or inhomogeneous cosmology, its treatment of shell crossing, multistreaming, Lagrangian-to-Eulerian mapping, and $N$-body discreteness/refinement strategies offers useful background on simulation methodology.",
+    "tags": [
+     "N-body simulations",
+     "prompt cusps",
+     "self-similar collapse",
+     "halo profiles",
+     "multistreaming"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.50043",
+   "title": "Radial Instability in QCD Axion Quasibreathers",
+   "link": "https://arxiv.org/abs/2612.50043",
+   "authors": "Luca Visinelli",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "type": "cross",
+   "abstract": "The lifetime of localized axion configurations depends on both their radiative losses and their stability against perturbations. In three spatial dimensions, attractive self-interactions give rise to a radial instability in the small-amplitude limit. Here we investigate how this instability governs the nonlinear evolution of quasibreathers in the full chiral QCD axion potential. Using an outgoing Floquet analysis, we recover the growth rate and fundamental radial mode of the unstable nonrelativistic axion star branch in the weak binding limit. At central fundamental amplitude $\\theta_{\\rm core}=2$, the growth rate exceeds the cubic Schr\u00f6dinger prediction by $28.6\\%$. Reducing the initial perturbation amplitude from $|\\delta|=10^{-3}$ to $3\\times10^{-4}$ delays half-core depletion by $37.36\\,m_a^{-1}$ and $37.46\\,m_a^{-1}$ for positive and negative perturbations, respectively, in agreement with the Floquet prediction of $37.39\\,m_a^{-1}$. By projecting the quasibreather residual onto the adjoint Floquet mode, we also predict the shift in depletion time under controlled refinement of the background grid.",
+   "ai": {
+    "summary": "QCD axions\u2014a leading dark matter candidate\u2014can clump into dense, localized oscillating field configurations known as axion stars or quasibreathers (so named because they slowly leak energy via scalar radiation rather than being strictly periodic). Even when radiative losses are tiny, attractive self-interactions in three spatial dimensions can trigger a radial instability that disrupts these objects on a much shorter timescale. In this paper, the author uses a new numerical code (DASQ) to construct multiharmonic quasibreathers in the full relativistic chiral QCD axion potential and computes their radial growth rates using an outgoing Floquet analysis, which tracks how small perturbations grow around a nearly periodic background. By linking these relativistic calculations to the nonrelativistic Gross-Pitaevskii-Poisson (GPP) and cubic nonlinear Schr\u00f6dinger (NLS) limits and running full nonlinear simulations, the author demonstrates that the linear Floquet mode accurately predicts both the onset of core energy depletion and how tiny numerical discretization errors seed the instability in unperturbed runs.",
+    "conclusions": [
+     "Connection to nonrelativistic limits: The outgoing relativistic Floquet mode smoothly extends the radial instability of dilute self-gravitating axion stars; at small central amplitude ($\\theta_{\\rm core}=0.1$) it matches the cubic NLS growth rate to within $3.6\\times 10^{-4}$, whereas at larger amplitude ($\\theta_{\\rm core}=2$) higher-order self-interactions and relativistic effects increase the growth rate by $28.6\\%$ ($\\gamma = 0.0322045$).",
+     "Instability dominates over radiation: At $\\theta_{\\rm core}=2$, the nominal radiative decay timescale ($\\tau_{\\rm rad} \\simeq 7.2\\times 10^{10}\\,m_a^{-1}$) exceeds the linear instability timescale ($\\tau_{\\rm inst} = \\gamma^{-1} \\simeq 31\\,m_a^{-1}$) by roughly nine orders of magnitude, meaning radial instability rather than scalar radiation drives the initial departure.",
+     "Floquet theory predicts nonlinear disruption: Reducing the initial perturbation amplitude from $|\\delta|=10^{-3}$ to $3\\times 10^{-4}$ at $\\theta_{\\rm core}=2$ delays half-core energy depletion by $37.36\\,m_a^{-1}$ (positive perturbation) and $37.46\\,m_a^{-1}$ (negative perturbation), matching the Floquet prediction $\\gamma^{-1}\\ln(10/3) = 37.39\\,m_a^{-1}$ (with similar agreement to within $2\\%$ at $\\theta_{\\rm core}=1$).",
+     "Discretization residuals seed unperturbed runs: Projecting the background evolution residual onto the adjoint Floquet mode predicts the shift in core depletion time under grid refinement to within $1.2\\%$ for second-order backgrounds, showing that the departure time of unperturbed simulations depends on numerical preparation rather than representing an intrinsic physical lifetime."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "QCD axion",
+     "axion stars",
+     "quasibreathers",
+     "Floquet analysis",
+     "nonlinear dynamics"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.50154",
+   "title": "Caustic magnification and the identification of gravitational-wave lensing",
+   "link": "https://arxiv.org/abs/2612.50154",
+   "authors": "Yu Shi, Sheng Long, Jiliang Jing",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "type": "cross",
+   "abstract": "Gravitational-wave lensing by galaxy clusters can lift distant millihertz binaries above threshold, yet strong magnification does not guarantee that lensing can be recognized in the waveform. We examine how well local caustic theory predicts both detectability and lensing identification. Near ordinary cusps, we show that the same reduced fourth derivative of the Fermat potential controls cusp formation and physical diffraction widths. In a fold perturbed by a Gaussian random potential at fixed tidal variance, this coupling causes higher detection thresholds to select larger scales that produce fewer but brighter cusps. Tests in a reconstructed cluster lens indicate that the quartic approximation predicts the total local recovery area far more accurately than it predicts which individual sources cross threshold. In a four-year LISA simulation near one cusp, we find that a bright triplet makes a distant binary detectable across a continuous source region, while its short delays mask lensing over the narrow inspiral band. Adding a fourth image outside the triplet exposes lensing across that region at fixed signal-to-noise ratio for any constant phase offset. At the central source and physical phase, it also markedly raises the fraction of noisy trials exceeding a fixed Bayesian evidence threshold. Our analysis further reveals that destructive interference after unlensed fitting allows a weak companion to lower the minimum residual initially, yet we prove that every threshold across a finite range still admits a unique critical amplitude. These results show that detecting a distant binary and recognizing its lensing can probe matter in different regions of the lens.",
+   "ai": {
+    "summary": "Gravitational waves (GWs) from distant black hole binaries can be strongly magnified by intervening galaxy clusters\u2014specifically near caustics, the regions where multiple lensed images merge and geometric optics predicts divergent brightness. However, because merging images near a cusp caustic have very short relative time delays, their combined amplification varies slowly across a narrow frequency band, allowing an unlensed waveform template with shifted distance, arrival time, and binary parameters to mimic the lensed signal and hide the lensing signature. Using wave-optics diffraction theory, statistical modeling of perturbed caustics, a reconstructed mass model of the cluster Abell 2744, and four-year LISA (Laser Interferometer Space Antenna) simulations of a $50+50\\,M_\\odot$ binary at $z_s=5$, the authors test how well local caustic theory predicts both signal detectability and lensing identifiability. They show that while local cusp diffraction accurately describes the aggregate detectable source area, recognizing that a signal is lensed often depends on a much fainter fourth image formed far outside the caustic core, whose longer time delay creates telltale interference fringes. Consequently, detecting magnified GW binaries and identifying them as lensed probe different spatial scales and regions of the cluster lens.",
+    "conclusions": [
+     "Near an ordinary cusp, the same reduced fourth derivative of the Fermat potential ($H$) governs both cusp formation density and physical diffraction widths; in a perturbed fold at fixed tidal variance, raising the detection threshold selects larger perturbation scales $\\ell$ that produce fewer cusps ($n_c \\propto \\ell^{-2}e^{-\\ell^2/(2\\ell_*^2)}$) but brighter cores ($P_C \\propto \\ell^{1/2}$).",
+     "In the reconstructed Abell 2744 cluster lens, the local quartic caustic approximation reproduces the total detectable source area accurately, yet the symmetric difference between predicted and exact threshold-crossing regions is several percent because local gains and losses cancel within individual cusps.",
+     "In a four-year LISA simulation ($2.65$\u2013$3.00\\text{ mHz}$) of a $50+50\\,M_\\odot$ binary at $z_s=5$, the bright merging triplet makes the source detectable across a continuous region while keeping the unlensed-fit residual $\\rho_{\\rm res}$ below the identification threshold ($\\zeta=3$, $\\rho_{\\rm res} \\approx 2.85$ at center), whereas adding a fainter fourth external image lifts $\\rho_{\\rm res}$ above threshold across the entire region at fixed total SNR for any constant phase offset and boosts Bayesian evidence in noisy trials.",
+     "Destructive interference between the unlensed-fit residuals of an off-center caustic core and a weak companion image causes $\\rho_{\\rm res}$ to initially decrease with companion amplitude $s$ (on $s \\in [0, 0.02]$) before rising monotonically to cross any threshold $\\zeta \\in [2.86, 4.79]$ at a unique critical amplitude (e.g., $s_3 \\approx 0.267$ for $\\zeta=3$)."
+    ],
+    "relevance": 1,
+    "relevance_reason": "This paper focuses on wave-optics gravitational-wave lensing by galaxy clusters in LISA, which is only loosely related background to your profile's focus on beyond-$\\Lambda$CDM simulations, emulators, Euclid large-scale structure, and inhomogeneous cosmology.",
+    "tags": [
+     "gravitational-wave lensing",
+     "LISA",
+     "caustic diffraction",
+     "galaxy clusters",
+     "wave optics"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.50273",
+   "title": "Critical relaxation and the source history of inflationary tracking",
+   "link": "https://arxiv.org/abs/2612.50273",
+   "authors": "Francisco Tello-Ortiz, A. V\u00e1squez, Ali \u00d6vg\u00fcn",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "type": "cross",
+   "abstract": "We reconstruct the source $J$ that drives a relaxing condensate along an inflationary trajectory with $\\dot\\phi^2=\\gamma H^{-m}$. The canonical scalar is proportional to the condensate mean, which obeys a linear relaxation equation. For $m>0$ and $\\tau\\propto H^{-\\ell}$ with $\\ell\\geq0$, the instantaneous equilibrium mean $\\chi J$ contains two terms of opposite sign in addition to an arbitrary offset. The accumulated field excursion scales as $H^{1+m/2}$ and the lag as $H^{-\\ell-m/2}$. If $\\chi$ is a power of $H$, a single power of $H$ in $J$ cannot sustain exact tracking. Four logarithmically spaced samples of $\\chi J$ determine $m$ for known $\\ell$. The same recurrence then predicts a fifth sample. For constant mobility $\\Gamma=\\chi/\\tau$, $m=6$ and $\\ell=2$, the sharp minimum of $\\Gamma\\Delta J/|\\dot\\mu_{\\rm end}|$ over the final 55 e-folds is $0.20093$, where $\\Delta J$ is the peak-to-peak variation and $\\mu$ the mean. We separate mean motion from fluctuations using finite-time increments and the quantum Fisher information of a displaced thermal oscillator. At the same cosmological benchmark, numerical mode evolution gives $n_s=0.97750$ and $r=0.03580$.",
+   "ai": {
+    "summary": "Some inflationary models propose that the inflaton field obeys a tracking law $\\dot{\\phi}^2 = \\gamma H^{-m}$, motivated by viewing the scalar field as the mean of a collective condensate near a critical phase transition. To test this microscopic picture, the authors distinguish between genuine motion of the condensate mean and background fluctuations using two tools: finite-time velocity increments of a damped noisy mode (an Ornstein\u2013Uhlenbeck process) and the quantum Fisher information (a geometric measure of how fast a quantum state changes) of a displaced thermal oscillator. They then solve the exact Friedmann\u2013Robertson\u2013Walker background for a canonical scalar field on this tracking trajectory and reconstruct the external source $J(H)$ required to drive a linearly relaxing condensate along it. Finally, they compute the resulting primordial perturbation observables $(n_s, r)$ and compare them against joint CMB observational contours.",
+    "conclusions": [
+     "In a linearly relaxing condensate ($\\tau \\dot{\\mu} + \\mu = \\chi J$) with power-law susceptibility $\\chi$ and relaxation time $\\tau \\propto H^{-\\ell}$, sustaining exact tracking $\\dot{\\phi}^2 = \\gamma H^{-m}$ requires $\\chi J$ to combine two opposite-sign power laws\u2014an accumulated field excursion scaling as $H^{1+m/2}$ and an instantaneous lag scaling as $H^{-\\ell-m/2}$\u2014meaning a single power-law source cannot maintain exact tracking.",
+     "Quantum Fisher information and static susceptibility probe different inverse moments of the excitation spectrum (e.g., scaling as $\\chi^{3/2}$ at zero temperature versus $\\beta\\chi$ in the classical thermal limit for a single oscillator), and state changes like squeezing can generate speed in state space even when the condensate mean is stationary.",
+     "Four logarithmically spaced samples of $\\chi J$ uniquely determine the tracking exponent $m$ (for known $\\ell$) and predict a fifth sample; for constant mobility $\\Gamma = \\chi/\\tau$ with $m=6$ and $\\ell=2$ over the final 55 e-folds, the normalized peak-to-peak source variation has a sharp minimum of $\\Gamma \\Delta J / |\\dot{\\mu}_{\\rm end}| = 0.20093$.",
+     "At the $m=6$, $N_*=55$ benchmark, numerical mode evolution gives a scalar spectral index $n_s = 0.97750$ and tensor-to-scalar ratio $r = 0.03580$, placing it near the upper end of the 95% observational contour ($r \\simeq 0.020$\u2013$0.036$)."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "inflation",
+     "quantum Fisher information",
+     "critical phenomena",
+     "scalar field",
+     "primordial perturbations"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.50936",
+   "title": "Topological Freeze-in of Dark Matter",
+   "link": "https://arxiv.org/abs/2612.50936",
+   "authors": "Bhaskar Das, Sagnik Mukherjee, James Unwin",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "type": "cross",
+   "abstract": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number. Gauging the Skyrme current gives rise to the topological portal, and the dark sector can be connected to the Standard Model via kinetic mixing of the $Z'$ with the hypercharge gauge boson, leading to a mass dimension seven portal operator of the form $Z'\\partial \\chi\\partial \\chi\\partial \\chi$. We highlight that such an operator construction is ideal for realizing a high-dimensional UV freeze-in scenario, which we call topological freeze-in. If the mass of the $Z'$ mediator is sufficiently large compared to the highest temperature of the Standard Model thermal bath ($m_{Z'}\\gg T_{\\rm Max}$) that the mediator can be integrated out, this presents a compelling example of a dimension nine freeze-in operator. Notably, if reheating is not instantaneous, then the dark matter abundance produced via such high-dimensional operators can be significantly enhanced compared to the instantaneous approximation. Another desirable feature of this topological portal is that the dark matter is automatically stabilised by the unbroken dark flavour symmetry without the need for ad hoc stabilizing symmetries. Topological freeze-in therefore provides a unified framework in which the portal, dark matter stability, and the interactions responsible for freeze-in all originate from the same underlying confining gauge theory.",
+   "ai": {
+    "summary": "In many particle physics models, dark matter resides in a confining 'dark sector' analogous to QCD, where dark quarks bind into composite dark pions ($\\chi$) that are naturally stabilized by an unbroken flavour symmetry. If dark baryon number is gauged by a heavy vector boson $Z'$, the low-energy theory couples $Z'$ to three dark pions through a topological 'Skyrme' current (a dimension-7 operator), which connects to the Standard Model via kinetic mixing. The authors study 'topological freeze-in,' in which dark pions are slowly produced out of thermal equilibrium from the Standard Model bath rather than freezing out from an initially thermal state. Depending on the $Z'$ mass relative to the dark pion mass and reheating temperature $T_{\\rm rh}$, they compute the relic abundance from mediator decays (IR freeze-in), $2 \\to 3$ quark-antiquark scatterings (UV freeze-in), and subsequent $\\chi Z' \\to \\chi\\chi$ scatterings that can exponentially amplify a seed population. When $Z'$ is much heavier than the maximum bath temperature, integrating it out produces a dimension-9 portal operator, providing a well-motivated model where non-instantaneous reheating can strongly boost dark matter production.",
+    "conclusions": [
+     "For a light mediator ($m_{Z'} \\ll T_{\\rm rh}$), dark matter can be produced via IR freeze-in from $Z' \\to 3\\chi$ decays or UV freeze-in from $q\\bar{q} \\to 3\\chi$ scatterings, with the relativistic scattering yield scaling steeply as $Y_\\chi \\propto T_{\\rm rh}^5 / f_\\chi^6$ and entering a Boltzmann-suppressed regime ($\\propto e^{-3m_\\chi/T_{\\rm rh}}$) for $m_\\chi > T_{\\rm rh}$.",
+     "If a thermal population of $Z'$ bosons exists at reheating, the dark-sector process $\\chi Z' \\to \\chi\\chi$ can trigger 'explosive freeze-in,' exponentially amplifying the initial dark pion abundance even when kinetic mixing $\\epsilon$ is very small.",
+     "In the heavy-mediator limit ($m_{Z'} \\gg T_{\\rm Max}$), integrating out the $Z'$ yields a dimension-9 contact operator whose UV freeze-in yield scales as $Y_\\chi \\propto T_{\\rm rh}^9 / (f_\\chi^6 m_{Z'}^4)$ under instantaneous reheating, while explosive freeze-in corrections remain small.",
+     "Because freeze-in operators of mass dimension $\\ge 8$ are dominated by the highest temperatures of the thermal bath, this dimension-9 topological portal offers a concrete, symmetry-protected setting where non-instantaneous reheating ($T_{\\rm Max} > T_{\\rm rh}$) can significantly enhance the final dark matter abundance."
+    ],
+    "relevance": 0,
+    "relevance_reason": "",
+    "tags": [
+     "dark matter",
+     "freeze-in",
+     "particle cosmology",
+     "effective field theory"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2612.51003",
+   "title": "Discrete teleparallel quantum cosmology",
+   "link": "https://arxiv.org/abs/2612.51003",
+   "authors": "Rudranil Roy, Giovanni Otalora",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "type": "cross",
+   "abstract": "We develop a formulation of quantum cosmology based on a simplicial discretization of teleparallel gravity, viewed as a gauge theory of the noncompact translation group $\\mathrm{T}(4)$. Localized Burgers fluxes through dual faces encode Weitzenb\u00f6ck torsion. In spatially flat Friedmann-Lema\u00eetre-Robertson-Walker (FLRW) spacetime, the projection of each Burgers vector onto its hinge vanishes. Nevertheless, retaining isotropic inter-hinge cross terms in the squared torsion trace yields a discrete action with the correct classical FLRW normalization. In minisuperspace, the intensive dual-plane Burgers flux is proportional to the canonical momentum conjugate to the extensive hinge area. Polymer regularization of this flux reproduces the form of the effective Friedmann equation of standard loop quantum cosmology without introducing an $\\mathrm{SU}(2)$ connection. For ordinary matter, a quantum bounce replaces the Big Bang singularity. To describe local fluctuations beyond the homogeneous vacuum sector of the discrete Wheeler-DeWitt equation, we consider an ensemble of independent simplicial cells with areas uniformly distributed between the Planck area and the square of the present Hubble radius. Averaging zero-point torsion fluctuations over this ensemble suppresses the variance of the local expansion rate by a factor of approximately $10^{-122}$ relative to its value at the bounce. The residual variance scales inversely with the square of the horizon radius and can be of order $\\Lambda/3$, depending on the lattice parameters. A covariant minimal-area regulator preserves vacuum Lorentz invariance at one loop. We estimate that the same coarse-graining suppresses both radiative Lorentz violation and quadratic photon dispersion in the expanding universe to levels well below current observational bounds.",
+   "ai": {
+    "summary": "The Teleparallel Equivalent of General Relativity (TEGR) reformulates gravity as a gauge theory of spacetime translations, where gravitational effects are encoded in torsion (the twisting of reference frames, analogous to crystal dislocations measured by Burgers vectors) rather than spacetime curvature. Standard simplicial discretizations of TEGR vanish in spatially flat FLRW cosmology because each Burgers vector lies orthogonal to its lattice hinge, but the authors show that retaining cross-terms between distinct hinges in the squared torsion trace recovers the exact classical FLRW action. In this minisuperspace, the Burgers flux acts as the canonical momentum conjugate to spatial area, and applying polymer quantization (a lattice-like shift-operator regularization) reproduces the effective Friedmann equation of loop quantum cosmology\u2014replacing the Big Bang singularity with a quantum bounce\u2014without introducing an $\\mathrm{SU}(2)$ connection. To go beyond the homogeneous background, they model the late-time universe as a statistical ensemble of independent cells with areas spanning from the Planck scale to the present Hubble horizon, finding that averaging zero-point torsion fluctuations suppresses the local expansion-rate variance by $\\sim 10^{-122}$ down to the scale of the observed cosmological constant. Finally, they show that a covariant minimal-area regulator preserves vacuum Lorentz invariance at one loop, while the same cosmological coarse-graining suppresses late-time Lorentz violation and photon dispersion far below gamma-ray burst bounds.",
+    "conclusions": [
+     "Retaining isotropic inter-hinge cross-terms in the discrete teleparallel torsion trace reproduces the exact classical flat FLRW kinetic normalization, identifying the intensive dual-plane Burgers flux as the canonical momentum conjugate to the macroscopic hinge area.",
+     "Polymer regularization of the translational Burgers flux yields the effective Friedmann equation $H^2 = \\frac{8\\pi G}{3}\\rho(1 - \\rho/\\rho_c)$, replacing the Big Bang singularity with a smooth quantum bounce at critical density $\\rho_c$ without requiring an $\\mathrm{SU}(2)$ Ashtekar-Barbero connection.",
+     "Averaging Gaussian zero-point torsion fluctuations over simplicial cells uniformly distributed between the Planck area $l_0^2$ and the horizon area $L^2 \\sim R_H^2$ suppresses the local expansion-rate variance by $(l_0/L)^2 \\approx 10^{-122}$, giving $\\langle H_d^2 \\rangle_{\\mathrm{today}} \\sim \\Lambda/3 \\sim 10^{-52}\\,\\mathrm{m}^{-2}$ (though deriving an effective $w \\approx -1$ dark-energy equation of state requires future backreaction work).",
+     "A covariant minimal-area regulator preserves exact one-loop vacuum Lorentz invariance ($\\xi_{\\mathrm{tele}} = 0$), and cosmological coarse-graining suppresses late-time radiative Lorentz violation ($\\Delta c/c \\sim 10^{-124} \\ll 10^{-20}$) and quadratic photon time delays ($\\Delta t \\sim 3 \\times 10^{-133}\\,\\mathrm{s}$ for $100\\,\\mathrm{TeV}$ photons) well below observational limits."
+    ],
+    "relevance": 1,
+    "relevance_reason": "This paper is only loosely related background: while it touches on an alternative formulation of gravity (teleparallel gravity) and coarse-graining local expansion-rate fluctuations to the scale of $\\Lambda$, its focus on quantum cosmology, polymer quantization, and Planck-scale Lorentz invariance is far from your work on late-time LSS simulations, emulators, and classical inhomogeneous GR.",
+    "tags": [
+     "teleparallel gravity",
+     "quantum cosmology",
+     "cosmological bounce",
+     "cosmological constant",
+     "Lorentz invariance"
+    ],
+    "source": "full text",
+    "model": "gemini-4-hydrogen",
+    "cost_usd": 0.0
+   }
+  },
+  {
+   "id": "2511.15851",
+   "title": "DESI-Like Hubble Expansion From Staged Symmetry Breaking: Constraints on Renormalizable Models",
+   "link": "https://arxiv.org/abs/2511.15851",
+   "authors": "Zachary J. Hoelscher, Thomas W. Kephart, Robert J. Scherrer, Kelly Holley-Bockelmann",
+   "categories": [
+    "astro-ph.CO",
+    "hep-th"
+   ],
+   "type": "replace",
+   "abstract": "The Dark Energy Spectroscopic Instrument (DESI) second data release shows a moderate preference for dark energy with a time-varying equation of state parameter, suggesting that the standard $\\Lambda$CDM model may need to be revised. In particular, DESI favors dark energy whose equation of state parameter can drop below $-1$, violating the null energy condition. Chen and Loeb have recently suggested that this violation may be avoided if a subcomponent of the dark matter possesses a time-dependent equation of state. In this work, we explore the space of possible models, in an effort to find a natural, renormalizable realization. We find that once one requires the model to be renormalizable, a construction that generates the desired expansion history is fairly broadly obstructed. While we are unable to produce a fully natural, renormalizable realization of their ideas, this work is valuable for constraining directions one might pursue for viable theoretical explanations of the DESI results. Our framework is also interesting for incorporating features that may be of interest for model building elsewhere, as our decay cascades enable decays that switch on at particular redshifts while also naturally incorporating a self-interacting dark matter candidate with a velocity-dependent cross section as a consequence of gauge invariance. While not strictly required by our framework, the second feature is relevant for addressing tensions between $\\Lambda$CDM and observations of small-scale structure, particularly the diversity of galactic rotation curves."
+  },
+  {
+   "id": "2308.04503",
+   "title": "Machian Gravity: A mathematical formulation for Mach's Principle",
+   "link": "https://arxiv.org/abs/2308.04503",
+   "authors": "Santanu Das",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO"
+   ],
+   "type": "replace",
+   "abstract": "The general theory of relativity (GR) was proposed with an aim of incorporating Mach's principle mathematically. Despite early hopes, it became evident that GR did not follow Mach's principle. Over time, multiple researchers attempted to develop gravity theories aligned with Machian idea. Although these theories successfully explained various aspects of Mach's principle, each of these theories possessed its own strengths and weaknesses. In this paper, we discuss some of these theories and then try to combine these theories into a single framework that can fully embrace Mach's principle. This new theory, termed Machian Gravity (MG) is a metric-based theory. Both the gravitational field equations and the equations of motion of test particles are formulated using the action principle ensuring compliance with all conservation laws. The theory converges to GR at solar system scales, but at larger scales, it diverges from GR and aligns with various modified gravity models proposed to explain dark sectors of the Universe. We have tested our theory against multiple observational data. It explains the galactic rotation curve without requiring additional dark matter (DM). The theory also resolves the discrepancy between dynamic mass and photometric mass in galaxy clusters without resorting to DM, but it introduces two additional parameters. On cosmological scales, the model naturally incorporates additional geometric terms that act as the dark components of the universe, allowing it to explain the observed expansion history without invoking separate dark matter or dark energy.}"
+  },
+  {
+   "id": "2412.00805",
+   "title": "Neutrino Diffusion within Dark Matter Spikes",
+   "link": "https://arxiv.org/abs/2412.00805",
+   "authors": "Motoko Fujiwara, Gonzalo Herrera, Shunsaku Horiuchi",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "type": "replace",
+   "abstract": "Multi-messenger observations of astrophysical transients provide powerful probes of the underlying source physics as well as beyond the Standard Model effects. Certain transients, such as tidal disruption events (TDEs), blazar flares, or even supernovae and related transients, can occur in the vicinity of supermassive black holes at the center of galaxies. In such environments, the dark matter (DM) density can be extremely high, resembling a spike or dense core. We study the motion of neutrinos through regions of dense DM where frequent scatterings off DM particles can occur, even into the diffusive regime. Using a Monte Carlo simulation of neutrino propagation, we predict the time delay of neutrinos with respect to photons for transients occurring within DM spikes, together with the accompanying energy loss. We find that elastic kinematics limits the delay to $c\\,\\langle\\Delta t\\rangle\\lesssim R\\,m_{\\rm DM}/E_\\nu$, so that large delays at high energies require heavy DM, where unitarity limits the cross section. Within the DM profiles and interaction scenarios considered here, DM-neutrino scattering cannot account for the tentative month-scale delays in TDEs. For a fermionic DM particle coupled to neutrinos through a vector mediator, delays of minutes to days are possible below neutrino energies of $\\sim 100$~GeV in parameter space allowed by laboratory constraints. We also find that for isotropically emitting sources, a full 3D transport treatment considerably weakens attenuation limits compared to existing 1D treatments, unless the DM is much lighter than the mediator."
+  },
+  {
+   "id": "2508.13062",
+   "title": "Search for Light Inelastic Dark Matter with Low-Energy Ionization Signatures Using PandaX-4T Data",
+   "link": "https://arxiv.org/abs/2508.13062",
+   "authors": "Yu-Chen Wang, Youhui Yun, Hong-Jian He, Yue Meng",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "hep-ex"
+   ],
+   "type": "replace",
+   "abstract": "Direct detection of light dark matter (DM) is generally challenging due to its small recoil energy. The exothermic inelastic scattering of DM can produce distinctive signatures in the DM direct detection experiments. We conduct the first search for exothermic inelastic dark matter (iDM) using low-energy unpaired ionization data from PandaX-4T. We demonstrate that PandaX-4T can probe the iDM mass-splitting down to 0.05 keV and probe the iDM mass to the sub-GeV range. For the iDM with a dark photon mediator, we use the PandaX-4T data to impose stringent bounds on the mixing parameter between the dark photon and the ordinary photon."
+  },
+  {
+   "id": "2607.05488",
+   "title": "The Fate of Black Hole-Induced Moduli Excursions in the Presence of Scalar Potentials",
+   "link": "https://arxiv.org/abs/2607.05488",
+   "authors": "Karim Benakli, Anna Chrysostomou",
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "type": "replace",
+   "abstract": "Large charged black holes can create macroscopic, locally weakly curved regions in which moduli take values different from their asymptotic values. We study how robust this mechanism is once the scalar has a nontrivial potential. In four-dimensional Einstein-Maxwell-dilaton theory, the massless GHS solution provides a finite exterior throat in which the scalar and the gauge coupling vary logarithmically. We develop fixed-throat diagnostics for the competition between the black hole gauge source and a scalar potential, and compare them with back-reacted exterior evolutions when needed. The relevant criterion is not the mere presence of a potential, but how its force behaves along the scalar trajectory traced by the black hole throat. Quadratic stabilizing potentials erase the throat when the Compton wavelength becomes comparable to the horizon scale. Runaway, periodic, and barrier-type potentials instead exhibit distinct failure modes controlled by their slope, sign, oscillations, or barrier distance along the GHS trajectory. A quintessence-like scalar remains effectively massless on astrophysical black hole scales, leaving the throat essentially unobstructed. If the charge belongs to a hidden sector, and if the scalar also controls visible couplings or bulk propagation, such surviving altered-modulus regions could leave phenomenological imprints in near-horizon accretion or emission."
+  },
+  {
+   "id": "2609.37878",
+   "title": "A Full-Sky SPHEREx Map of Integrated 3.3 and 3.4 \u03bcm PAH Emission",
+   "link": "https://arxiv.org/abs/2609.37878",
+   "authors": "Roke Cepeda-Arroita, Clive Dickinson, J. Alberto Rubi\u00f1o-Mart\u00edn, Ricardo T. G\u00e9nova-Santos, Gabriel A. Hoerning, Stuart E. Harper, Debabrata Adak",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "type": "replace",
+   "abstract": "Polycyclic aromatic hydrocarbons (PAHs) are among the smallest carbonaceous grains of the interstellar medium. Their infrared bands trace these grains and the radiation field that excites them, and are widely used as diagnostics of photodissociation regions, dust processing and star formation. We present full-sky maps of the integrated radiance of the 3.3 $\\mu$m aromatic C-H stretch and of the adjacent 3.4-3.5 $\\mu$m complex, usually attributed to aliphatic C-H bonds, built from all the SPHEREx spectral images of Data Release 1 and Quick Release 3 (568,621 exposures, 2.42-4.42 $\\mu$m). Existing all-sky PAH tracers are broadband, so the band emission can only be inferred by assuming a spectrum; SPHEREx samples the spectrum finely enough for the bands to be measured directly. We fit the spectrum of every sky pixel with a continuum, the two bands with profiles measured from the data, hydrogen recombination lines, ice absorption and a smooth offset for every exposure, in one global fit. This suppresses the stripes left by the zodiacal light without filtering the maps. The maps have 2.6' resolution, cover the whole sky including the inner Galactic plane, and reach a noise of $1.5\\times10^{-11}$ W m$^{-2}$ sr$^{-1}$ in cells of 3.4' at 3.3 $\\mu$m at high Galactic latitude. These are the first full-sky maps of PAH band emission measured from spectra. They do not depend on an assumed PAH spectrum or on a dust model. The maps are meant as a general resource for the study of the smallest interstellar grains, from their abundance and aliphatic content to their role as candidate carriers of the anomalous microwave emission. The maps, their uncertainties, a reliability mask and an explanatory supplement are public at this https URL ."
+  },
+  {
+   "id": "2612.41477",
+   "title": "Field Redefinitions and Equal-Time Obstructions in Inflationary Loops",
+   "link": "https://arxiv.org/abs/2612.41477",
+   "authors": "Cheng-Jun Fang, Zong-Kuan Guo",
+   "categories": [
+    "hep-th",
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "type": "replace",
+   "abstract": "Different fields describe the same inflationary perturbations, yet their loop spectra can differ in ultraviolet structure and in the counterterms they require. We show how to match one-loop predictions for two nonlinearly related fields. For smooth features in the decoupling limit of canonical single-field inflation, we compare the inflaton fluctuation on flat slices with the Goldstone clock of the effective field theory. Two obstacles arise. During evolution, imposing zero mean separately selects backgrounds with different velocities, requiring an extra kinetic counterterm for the clock at finite momentum. On the observation slice, a changing velocity can produce an equal-time $r^{-4}$ contact singularity in a nonlinear variable. Its coefficient is determined by the covariant Hessian in field space. By averaging each insertion in time, matching the operators, and removing the evolution within the window, we recover a unique, window-independent canonical spectrum from clock correlators. This equivalence lets us use the simpler canonical dynamics to study ultra-slow roll. For the sharpest transitions we consider, the one-loop correction is $8.5\\%$ of tree level at the first tree peak. Near the loop peak at shorter wavelengths it reaches $120\\%$ of the tree value at the same momentum."
+  }
+ ]
+}
